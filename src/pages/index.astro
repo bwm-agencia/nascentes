@@ -205,16 +205,18 @@ const pacotesHome = (marcados.length ? marcados : todos).slice(0, 3);
   </div>
   <div class="pkg-grid">
     {pacotesHome.map((x) => (
-      <div class="pkg-card reveal">
+      <div class={`pkg-card reveal${x.entry.esgotado ? " pkg-card--esgotado" : ""}`}>
+        {x.entry.esgotado && <span class="esgotado-selo">Esgotado</span>}
         <div class={`pkg-thumb${x.entry.temaNatal || x.entry.temaReveillon ? " xm-host" : ""}`}><img src={img(x.entry.cardFoto) || img(x.entry.fotoHero)} alt={x.entry.fotoAlt} loading="lazy" />{x.entry.temaNatal && <NatalDeco />}{x.entry.temaReveillon && <ReveillonDeco />}</div>
         <div class="pkg-body">
           <p class="eyebrow">{x.entry.cardEtiqueta || x.entry.etiqueta}</p>
           <h3>{x.entry.titulo}</h3>
+          {x.entry.validade && <p class="validade">{x.entry.validade}</p>}
           <ul>
             {(x.entry.cardItens.length ? x.entry.cardItens : (x.entry.inclui[0]?.itens ?? []).map((it) => it.texto)).slice(0, 4).map((t) => <li>{t}</li>)}
           </ul>
           <a class="link-glow" href={`/pacotes/${x.slug}`}>Ver pacote <span class="arrow">→</span></a>
-          {' '}<a class="link-glow" href={wa(`Olá! Quero saber mais sobre o pacote ${x.entry.titulo}.`)} target="_blank" rel="noopener">Consultar <span class="arrow">→</span></a>
+          {' '}{!x.entry.esgotado && <a class="link-glow" href={wa(`Olá! Quero saber mais sobre o pacote ${x.entry.titulo}.`)} target="_blank" rel="noopener">Consultar <span class="arrow">→</span></a>}
         </div>
       </div>
     ))}

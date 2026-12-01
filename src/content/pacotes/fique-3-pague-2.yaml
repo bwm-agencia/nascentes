@@ -9,19 +9,19 @@ redirecionar:
 palavraChave: fique 3 pague 2
 palavrasSecundarias: []
 metaTitulo: 'Fique 3, pague 2 em Brotas: 3ª diária grátis'
-metaDescricao: Reserve 2 diárias e ganhe a 3ª grátis em Brotas. Suíte temática com hidromassagem ou ofurô e café da manhã incluso. Válido para novembro.
+metaDescricao: Reserve 2 diárias e ganhe a 3ª grátis em Brotas. Suíte temática com hidromassagem ou ofurô e café da manhã incluso. Válido o ano todo.
 semIndexar: false
 fotoFoco: 55
 fotoHero: /uploads/pacotes/primavera-romantica-hero.webp
 fotoAlt: Casal relaxando na cama da suíte temática
-etiqueta: Fique 3, pague 2 em novembro
+etiqueta: Fique 3, pague 2
 tituloAntes: Três noites em Brotas,
 tituloDestaque: pagando duas
-chamada: Suíte temática, banheira de hidromassagem ou ofurô e café da manhã completo. Em novembro, a terceira diária é por nossa conta.
+chamada: Suíte temática, banheira de hidromassagem ou ofurô e café da manhã completo. A terceira diária é por nossa conta.
 dias: []
 precoValor: '1.070'
 precoTermos: a partir de, 3 noites para o casal
-mensagemWhatsapp: 'Olá! Vi a oferta *Fique 3, pague 2* de novembro no site e quero reservar. Meu nome é '
+mensagemWhatsapp: 'Olá! Vi a oferta *Fique 3, pague 2* no site e quero reservar. Meu nome é '
 opcoes:
 - nome: Suíte com hidromassagem
   subtitulo: 14 suítes temáticas, banheira para o casal
@@ -31,7 +31,7 @@ opcoes:
   - 2 diárias com café da manhã completo
   - 3ª diária grátis (sem café)
   - Banheira de hidromassagem para o casal
-  mensagemWhatsapp: 'Olá! Quero a oferta Fique 3, pague 2 de novembro na suíte com hidromassagem (R$ 1.300). Meu nome é '
+  mensagemWhatsapp: 'Olá! Quero a oferta Fique 3, pague 2 na suíte com hidromassagem (R$ 1.300). Meu nome é '
 - nome: Suíte com ofurô
   subtitulo: 4 suítes temáticas, ofurô cromoterápico
   valor: '1.070'
@@ -40,11 +40,11 @@ opcoes:
   - 2 diárias com café da manhã completo
   - 3ª diária grátis (sem café)
   - Ofurô cromoterápico individual
-  mensagemWhatsapp: 'Olá! Quero a oferta Fique 3, pague 2 de novembro na suíte com ofurô (R$ 1.070). Meu nome é '
+  mensagemWhatsapp: 'Olá! Quero a oferta Fique 3, pague 2 na suíte com ofurô (R$ 1.070). Meu nome é '
 opcoesEtiqueta: Escolham a suíte
 opcoesTitulo: Duas formas de aproveitar a oferta
 opcoesTexto: Os valores são para o casal, pelas três noites. As duas primeiras incluem café da manhã completo.
-notaOpcoes: O café da manhã da 3ª manhã é opcional e cobrado à parte. Válido para novembro, mínimo de 2 diárias, sujeito à disponibilidade. Não vale em feriados.
+notaOpcoes: O café da manhã da 3ª manhã é opcional e cobrado à parte. Válido o ano todo, mínimo de 2 diárias, sujeito à disponibilidade. Não vale em feriados.
 incluiTitulo: Mais tempo juntos, sem pesar no bolso
 incluiTexto: Três noites, duas pagas. Veja como fica a estadia.
 inclui:
@@ -73,7 +73,7 @@ resumo:
   valor: R$ 1.300
 - rotulo: Com ofurô
   valor: R$ 1.070
-validade: Novembro. Mínimo de 2 diárias, exceto feriados
+validade: Válido o ano todo, exceto feriados
 legendaCafe: Incluso nas duas primeiras manhãs
 brotas:
   etiqueta: Brotas, o grande motivo dessa viagem

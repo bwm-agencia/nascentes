@@ -70,6 +70,7 @@ const faqLd = JSON.stringify({
     <p class="crumb"><a href="/pacotes">Pacotes</a> / {p.titulo}</p>
     <p class="eyebrow">{p.etiqueta}</p>
     <h1>{p.tituloAntes} {p.tituloDestaque && <em>{p.tituloDestaque}</em>}</h1>
+    {p.esgotado && <p class="lp-esgotado" role="status"><strong>Pacote esgotado</strong><span>Não temos mais vagas neste pacote. Veja os outros pacotes ou fale com a gente para saber de outras datas.</span></p>}
     <p class="lead">{p.chamada}</p>
     {p.dias.length > 0 && (
       <div class="lp-days" aria-label="Datas do pacote">{p.dias.map((d) => <span class={`lp-day${d.feriado ? ' hol' : ''}`}><span class="dw">{d.semana}</span><span class="dn">{d.dia}</span><span class="mo">{d.mes}</span></span>)}</div>
@@ -78,8 +79,11 @@ const faqLd = JSON.stringify({
       <span class="value">{moeda && <small>R$</small>}{p.precoValor}</span>
       <span class="terms">{p.precoTermos}</span>
     </div>
+    {p.validade && <p class="lp-validade">{p.validade}</p>}
     <div class="lp-actions">
-      <a class="cta-glow" href={wa(msg)} target="_blank" rel="noopener">Reservar no WhatsApp</a>
+      {p.esgotado
+        ? <a class="cta-glow" href="/pacotes">Ver outros pacotes</a>
+        : <a class="cta-glow" href={wa(msg)} target="_blank" rel="noopener">Reservar no WhatsApp</a>}
       <a class="link-glow" href="#incluso">O que está incluso <span class="arrow">↓</span></a>
     </div>
   </div>
@@ -101,7 +105,7 @@ const faqLd = JSON.stringify({
         <h3>{o.nome}</h3>{o.subtitulo && <p class="sub">{o.subtitulo}</p>}
         <p class="value"><small>R$</small>{o.valor}</p>{o.por && <p class="per">{o.por}</p>}
         <ul>{o.itens.map((it) => <li><Fragment set:html={check} /><span>{it}</span></li>)}</ul>
-        <a class="cta-glow cta-glow--small" href={wa(o.mensagemWhatsapp || msg)} target="_blank" rel="noopener">Reservar esta opção</a>
+        {!p.esgotado && <a class="cta-glow cta-glow--small" href={wa(o.mensagemWhatsapp || msg)} target="_blank" rel="noopener">Reservar esta opção</a>}
       </div>
     ))}
   </div>
@@ -170,8 +174,10 @@ const faqLd = JSON.stringify({
       <p class="value">{moeda && <small>R$</small>}{p.precoValor}</p>
       <p class="per">{p.precoResumo || p.precoTermos}</p>
       <dl>{p.resumo.map((r) => <div><dt>{r.rotulo}</dt><dd>{r.valor}</dd></div>)}{p.validade && <div><dt>Validade</dt><dd>{p.validade}</dd></div>}</dl>
-      <a class="cta-glow" href={wa(msg)} target="_blank" rel="noopener">Quero reservar agora</a>
-      <p class="note">Reserva direto com a equipe, pelo WhatsApp</p>
+      {p.esgotado
+        ? <p class="note"><strong>Pacote esgotado</strong></p>
+        : <><a class="cta-glow" href={wa(msg)} target="_blank" rel="noopener">Quero reservar agora</a>
+      <p class="note">Reserva direto com a equipe, pelo WhatsApp</p></>}
     </aside>
   </div>
 </section>
@@ -275,14 +281,14 @@ const faqLd = JSON.stringify({
     <h2>{p.ctaTitulo}{p.ctaDestaque && <><br /><span class="accent">{p.ctaDestaque}</span></>}</h2>
     {p.ctaTexto && <p class="sub">{p.ctaTexto}</p>}
     <div class="actions">
-      <a class="btn-whatsapp" href={wa(msg)} target="_blank" rel="noopener">Reservar no WhatsApp</a>
+      {!p.esgotado && <a class="btn-whatsapp" href={wa(msg)} target="_blank" rel="noopener">Reservar no WhatsApp</a>}
       <a class="btn-outline" href="/pacotes">Ver outros pacotes</a>
     </div>
   </div>
 </section>
 <Footer />
-<div class="lp-sticky" id="lp-sticky">
+{!p.esgotado && <div class="lp-sticky" id="lp-sticky">
   <p class="p">{moeda ? `R$ ${p.precoValor}` : p.precoValor}<small>{p.precoTermos}</small></p>
   <a class="cta-glow cta-glow--small" href={wa(msg)} target="_blank" rel="noopener">Reservar</a>
-</div>
+</div>}
 </Layout>

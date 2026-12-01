@@ -970,3 +970,13 @@ section{ position:relative; }
 .topbar:has(~ .fullnav.open){ background:var(--ink); }
 .topbar:has(~ .fullnav.open) .logo-vertical{ display:none; }
 .topbar:has(~ .fullnav.open) .logo-horizontal{ display:block; }
+
+/* Validade e pacote esgotado (cards da home) */
+.pkg-card{ position:relative; }
+.pkg-card .validade{ margin:-8px 0 14px; font-size:.86rem; font-weight:600; color:var(--amber-soft); }
+.pkg-card--esgotado .pkg-thumb img{ filter:grayscale(.85) brightness(.6); }
+.pkg-card .esgotado-selo{
+  position:absolute; top:18px; right:18px; z-index:3; padding:10px 18px; border-radius:999px;
+  background:#B3261E; color:#fff; font-size:.8rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase;
+  box-shadow:0 8px 20px rgba(0,0,0,.45);
+}

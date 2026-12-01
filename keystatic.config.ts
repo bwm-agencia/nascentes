@@ -88,6 +88,7 @@ export default config({
         titulo: fields.slug({ name: { label: 'Nome do pacote', description: 'Ex.: Pacote Feriado de Natal. Vira o endereço da página.', validation: { isRequired: true } } }),
         publicado: fields.checkbox({ label: 'Publicado no site', description: 'Desmarque para esconder o pacote sem apagá-lo.', defaultValue: true }),
         destaque: fields.checkbox({ label: 'Mostrar em destaque na lista de pacotes', defaultValue: false }),
+        esgotado: fields.checkbox({ label: 'Pacote esgotado', description: 'Marque quando não houver mais vagas. O pacote continua no site, com selo "Esgotado" no card e aviso no topo da página, e o botão de reservar some. Desmarque se abrirem vagas.', defaultValue: false }),
         destaqueTopo: fields.checkbox({ label: 'Fixar no topo da lista, em destaque grande', description: 'O pacote aparece acima dos demais, em um cartão largo com selo. Use para feriados e campanhas da vez. Vale para vários, mas funciona melhor com um ou dois.', defaultValue: false }),
         temaNatal: fields.checkbox({ label: 'Decoração de Natal no topo da página', description: 'Acrescenta pisca-pisca, brilho dourado e flocos suaves sobre a foto principal. Desmarque depois do Natal ou deixe desmarcado em outros pacotes.', defaultValue: false }),
         temaReveillon: fields.checkbox({ label: 'Fogos de artifício no topo da página', description: 'Acrescenta céu noturno e fogos animados sobre a foto principal. Use no pacote de Réveillon e desmarque depois da virada.', defaultValue: false }),
@@ -116,7 +117,7 @@ export default config({
         ),
         precoValor: fields.text({ label: 'Preço (só o número)', description: 'Ex.: 1.070', ...check }),
         precoTermos: fields.text({ label: 'Condição do preço', description: 'Ex.: a partir de, 3 noites para o casal', ...check }),
-        validade: fields.text({ label: 'Validade', description: 'Ex.: Outubro de 2026' }),
+        validade: fields.text({ label: 'Validade', description: 'Aparece no card da lista e no topo da página do pacote. Ex.: Válido até 20 de dezembro, exceto feriados' }),
         precoResumo: fields.text({ label: 'Condição do preço no quadro de resumo (opcional)', description: 'Se vazio, repete a condição do preço acima.' }),
         mensagemWhatsapp: fields.text({ label: 'Mensagem do WhatsApp', description: 'Texto que já vai escrito quando a pessoa clicar em reservar.', multiline: true, ...check }),
         opcoes: fields.array(
