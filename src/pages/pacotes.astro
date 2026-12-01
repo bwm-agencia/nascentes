@@ -8,9 +8,12 @@ import { listPacotes, img, wa } from '../lib/content';
 const todos = await listPacotes();
 const novos = [...todos.filter((n) => n.entry.destaqueTopo), ...todos.filter((n) => !n.entry.destaqueTopo)];
 // Natal e Réveillon (datas de fim de ano) ficam lado a lado, logo depois do destaque do topo
-const topo = todos.filter((n) => n.entry.destaqueTopo);
-const festivos = todos.filter((n) => !n.entry.destaqueTopo && (n.entry.temaNatal || n.entry.temaReveillon)).slice(0, 2);
-const resto = todos.filter((n) => !n.entry.destaqueTopo && !festivos.includes(n));
+// Pacotes esgotados saem da grade principal e ficam numa faixa compacta no fim da lista
+const esgotados = todos.filter((n) => n.entry.esgotado);
+const ativos = todos.filter((n) => !n.entry.esgotado);
+const topo = ativos.filter((n) => n.entry.destaqueTopo);
+const festivos = ativos.filter((n) => !n.entry.destaqueTopo && (n.entry.temaNatal || n.entry.temaReveillon)).slice(0, 2);
+const resto = ativos.filter((n) => !n.entry.destaqueTopo && !festivos.includes(n));
 const tick = '<svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>';
 ---
 <Layout title={"Pacotes para Brotas — Pousada das Nascentes"} script="/js/pacotes.js">
@@ -38,6 +41,18 @@ const tick = '<svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>';
     )}
     {resto.map((n) => <PacoteCard n={n} />)}
   </div>
+  {esgotados.length > 0 && (
+    <div class="esgotados-faixa">
+      <p class="esgotados-titulo">Pacotes esgotados</p>
+      {esgotados.map((n) => (
+        <a class="esgotado-linha" href={`/pacotes/${n.slug}`}>
+          <span class="el-foto" style={`background-image:url('${img(n.entry.cardFoto) || img(n.entry.fotoHero)}')`}></span>
+          <span class="el-nome">{n.entry.titulo}<small>{n.entry.validade}</small></span>
+          <span class="esgotado-pill">Esgotado</span>
+        </a>
+      ))}
+    </div>
+  )}
 </section>
 
 {novos.some((n) => n.entry.temaReveillon) && <script is:inline src="/js/fogos.js" defer></script>}

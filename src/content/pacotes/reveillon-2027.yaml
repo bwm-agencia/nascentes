@@ -2,7 +2,7 @@ titulo: Réveillon 2027
 publicado: true
 destaque: false
 esgotado: true
-mostrarNaHome: true
+mostrarNaHome: false
 temaReveillon: true
 ordem: 2
 redirecionar:
