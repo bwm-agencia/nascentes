@@ -1,5 +1,6 @@
 ---
 import NatalDeco from '../components/NatalDeco.astro';
+import NatalFaixa from '../components/NatalFaixa.astro';
 import ReveillonDeco from '../components/ReveillonDeco.astro';
 import Layout from '../layouts/Layout.astro';
 import Menu from '../components/Menu.astro';
@@ -24,6 +25,7 @@ const pacotesHome = (marcados.length ? marcados : todos).slice(0, 3);
       <a class="cta-glow" href="https://api.whatsapp.com/send?phone=5514991797722&text=Olá! Gostaria de consultar valores e disponibilidade." target="_blank" rel="noopener">Reservar a nossa noite</a>
       <a class="link-glow" href="/suites">Ver suítes <span class="arrow">→</span></a>
     </div>
+    <NatalFaixa />
   </div>
   <div class="scroll-hint"><span>Role</span><span class="line"></span></div>
 </section>

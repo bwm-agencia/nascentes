@@ -1,9 +1,10 @@
 titulo: Natal 2026
 publicado: true
-destaque: false
+destaque: true
+destaqueTopo: true
 mostrarNaHome: true
 temaNatal: true
-ordem: 2
+ordem: 1
 redirecionar:
   discriminant: nenhum
   value: null
@@ -170,7 +171,6 @@ ctaTitulo: O Natal está chegando
 ctaDestaque: garanta a sua suíte
 ctaTexto: Escolham a suíte e o período, chamem no WhatsApp e a gente confirma a disponibilidade na hora.
 cardItens:
-- De 23 a 27/12/2026
 - Mínimo de 2 diárias, 5ª cortesia para quem ficar 4
 - Suítes temáticas com hidromassagem ou ofurô
 - Café da manhã todos os dias

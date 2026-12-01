@@ -6,9 +6,12 @@ interface Props {
   logoHref?: string;
 }
 const { active = '', logoHref = '/' } = Astro.props;
+const NATAL_FIM = '2026-12-27T23:59:59-03:00';
+const mostrarNatal = Date.now() <= new Date(NATAL_FIM).getTime();
 
 const links = [
   { href: '/pacotes', label: 'Pacotes' },
+  ...(mostrarNatal ? [{ href: '/pacotes/natal-2026', label: 'Natal', natal: true }] : []),
   { href: '/suites', label: 'Suítes' },
   { href: '/experiencia', label: 'A experiência' },
   { href: '/cafe-da-manha', label: 'Café da manhã' },
@@ -22,7 +25,7 @@ const links = [
   <div class="topbar-right">
     <ul class="nav-links">
       {links.map((l) => (
-        <li><a href={l.href} style={active === l.href ? 'color:var(--amber-soft);' : undefined}>{l.label}</a></li>
+        <li><a href={l.href} class={l.natal ? 'nav-natal' : undefined} data-fim={l.natal ? NATAL_FIM : undefined} style={active === l.href ? 'color:var(--amber-soft);' : undefined}>{l.label}</a></li>
       ))}
     </ul>
     <a class="cta-glow cta-glow--small" href={whatsappUrl} target="_blank" rel="noopener">Reservar</a>
@@ -32,6 +35,14 @@ const links = [
   </div>
 </header>
 <nav class="fullnav">
-  {links.map((l) => <a href={l.href}>{l.label}</a>)}
+  {links.map((l) => <a href={l.href} class={l.natal ? 'nav-natal' : undefined} data-fim={l.natal ? NATAL_FIM : undefined}>{l.label}</a>)}
   <a class="cta-glow" href={whatsappUrl} target="_blank" rel="noopener">Reservar</a>
 </nav>
+<style is:global>
+.nav-links a.nav-natal, .fullnav a.nav-natal{ background:linear-gradient(135deg,#F2C879,#E8A84C); color:#0B0607 !important; padding:5px 12px !important; border-radius:999px; font-weight:800; letter-spacing:.08em; }
+.nav-links a.nav-natal::after{ display:none; }
+.fullnav a.nav-natal{ display:inline-block; }
+</style>
+<script is:inline>
+(function(){document.querySelectorAll('.nav-natal').forEach(function(e){if(Date.now()>new Date(e.dataset.fim).getTime()){var li=e.closest('li');(li||e).remove();}});})();
+</script>

@@ -1,0 +1,30 @@
+---
+import { listPacotes } from '../lib/content';
+// Faixa de destaque do Natal no topo da página inicial. Some sozinha depois de 27/12.
+const FIM = '2026-12-27T23:59:59-03:00';
+const natal = (await listPacotes()).find((x) => x.entry.temaNatal && !x.entry.esgotado);
+const ativo = !!natal && Date.now() <= new Date(FIM).getTime();
+const preco = natal && /^[\d.,]+$/.test(natal.entry.precoValor.trim()) ? `R$ ${natal.entry.precoValor}` : natal?.entry.precoValor;
+---
+{ativo && natal && (
+  <a class="natal-faixa" id="natal-faixa" href={`/pacotes/${natal.slug}`} data-fim={FIM}>
+    <span class="nf-tag">Natal em Brotas</span>
+    <span class="nf-txt">23 a 27/12 · happy hour com chopp na noite de 24/12 · a partir de <b>{preco}</b></span>
+    <span class="nf-go">Ver pacote <i>→</i></span>
+  </a>
+)}
+<style is:global>
+.natal-faixa{ display:inline-flex; align-items:center; gap:14px; flex-wrap:wrap; margin-top:30px; padding:12px 12px 12px 20px;
+  border:1px solid rgba(242,200,121,.7); border-radius:999px; background:rgba(11,6,7,.55); backdrop-filter:blur(8px);
+  box-shadow:0 0 0 1px rgba(232,168,76,.15), 0 14px 40px -16px rgba(232,168,76,.55); color:#F3EDE2; max-width:100%;
+  transition:transform .3s, border-color .3s; }
+.natal-faixa:hover{ transform:translateY(-2px); border-color:#F2C879; }
+.natal-faixa .nf-tag{ font-size:.72rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:#F2C879; }
+.natal-faixa .nf-txt{ font-size:.92rem; line-height:1.4; }
+.natal-faixa .nf-txt b{ color:#F2C879; font-weight:700; }
+.natal-faixa .nf-go{ padding:9px 18px; border-radius:999px; background:linear-gradient(135deg,#E8A84C,#C97A2B); color:#0B0607; font-size:.82rem; font-weight:700; white-space:nowrap; }
+@media (max-width:700px){ .natal-faixa{ border-radius:22px; padding:14px 16px; gap:8px; } .natal-faixa .nf-go{ align-self:flex-start; } }
+</style>
+<script is:inline>
+(function(){var e=document.getElementById('natal-faixa');if(e&&Date.now()>new Date(e.dataset.fim).getTime())e.remove();})();
+</script>

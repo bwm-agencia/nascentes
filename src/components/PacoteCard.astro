@@ -14,6 +14,7 @@ const itens = (n.entry.cardItens.length ? n.entry.cardItens : (n.entry.inclui[0]
     <p class="eyebrow">{n.entry.cardEtiqueta || n.entry.etiqueta}</p>
     <h3><a href={`/pacotes/${n.slug}`}>{n.entry.titulo}</a></h3>
     {n.entry.destaqueTopo && n.entry.chamada && <p class="topo-chamada">{n.entry.chamada}</p>}
+    {n.entry.destaqueTopo && n.entry.precoValor && !n.entry.esgotado && <p class="topo-preco"><span>{n.entry.precoTermos.split(',')[0]}</span> <b>{/^[\d.,]+$/.test(n.entry.precoValor.trim()) ? `R$ ${n.entry.precoValor}` : n.entry.precoValor}</b></p>}
     {n.entry.validade && <p class="validade">{n.entry.validade}</p>}
     <ul>
       {itens.map((t: string) => <li><Fragment set:html={tick} />{t}</li>)}
