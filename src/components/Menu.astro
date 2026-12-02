@@ -52,6 +52,13 @@ const links = [
 .nav-links a.nav-natal, .fullnav a.nav-natal{ background:linear-gradient(135deg,#F2C879,#E8A84C); color:#0B0607 !important; padding:5px 12px !important; border-radius:999px; font-weight:800; letter-spacing:.08em; }
 .nav-links a.nav-natal::after{ display:none; }
 .fullnav a.nav-natal{ display:inline-block; }
+@media (max-width:900px){
+  nav.fullnav{ gap:12px !important; padding:96px 24px 28px !important; }
+  nav.fullnav a:not(.cta-glow):not(.nav-natal){ font-size:clamp(1.4rem,6.2vw,1.75rem) !important; line-height:1.15; }
+  nav.fullnav a.nav-natal{ font-size:1.15rem !important; padding:4px 14px !important; }
+  nav.fullnav .cta-glow{ margin-top:4px; }
+  nav.fullnav .lang-switch{ margin-top:12px; }
+}
 </style>
 <script is:inline>
 (function(){document.querySelectorAll('.nav-natal').forEach(function(e){if(Date.now()>new Date(e.dataset.fim).getTime()){var li=e.closest('li');(li||e).remove();}});})();
