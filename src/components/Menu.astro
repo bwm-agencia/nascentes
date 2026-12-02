@@ -52,10 +52,10 @@ const links = [
 .nav-links a.nav-natal::after{ display:none; }
 .fullnav a.nav-natal{ display:inline-block; }
 @media (max-width:900px){
-  nav.fullnav{ gap:12px !important; padding:96px 24px 28px !important; }
-  nav.fullnav a:not(.cta-glow):not(.nav-natal){ font-size:clamp(1.4rem,6.2vw,1.75rem) !important; line-height:1.15; }
+  nav.fullnav{ gap:clamp(10px,2.9svh,30px) !important; padding:clamp(84px,12svh,120px) 24px clamp(20px,4svh,48px) !important; }
+  nav.fullnav a:not(.cta-glow):not(.nav-natal){ font-size:clamp(1.25rem,min(6.4vw,3.5svh),1.95rem) !important; line-height:1.15; }
   nav.fullnav a.nav-natal{ font-size:1rem !important; padding:3px 14px !important; margin:2px 0; }
-  nav.fullnav .cta-glow{ margin-top:10px; font-family:var(--sans,inherit) !important; font-style:normal !important; font-size:1rem !important; font-weight:700; letter-spacing:.04em; padding:14px 38px !important; width:auto; }
+  nav.fullnav .cta-glow{ margin-top:clamp(6px,1.8svh,20px); font-family:var(--sans,inherit) !important; font-style:normal !important; font-size:1rem !important; font-weight:700; letter-spacing:.04em; padding:14px 38px !important; width:auto; }
 }
 </style>
 <script is:inline>
