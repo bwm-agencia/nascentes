@@ -1,0 +1,25 @@
+1471§§Shall we book your Água Suite?§§¿Reservamos tu Suite Água?
+1472§§Shall we book your Amarula Suite?§§¿Reservamos tu Suite Amarula?
+1473§§Shall we book your Amazonas Suite?§§¿Reservamos tu Suite Amazonas?
+1474§§Shall we book your Bartira Suite?§§¿Reservamos tu Suite Bartira?
+1475§§Shall we book your Bronze Lenda Suite?§§¿Reservamos tu Suite Bronze Lenda?
+1476§§Shall we book your Buriti Suite?§§¿Reservamos tu Suite Buriti?
+1477§§Shall we book your Fogo Suite?§§¿Reservamos tu Suite Fogo?
+1478§§Shall we book your Indiana Suite?§§¿Reservamos tu Suite Indiana?
+1479§§Shall we book your Irati Suite?§§¿Reservamos tu Suite Irati?
+1480§§Shall we book your Maria Bonita Suite?§§¿Reservamos tu Suite Maria Bonita?
+1481§§Shall we book your Orquídea Terra Suite?§§¿Reservamos tu Suite Orquídea Terra?
+1482§§Shall we book your Romântica Suite?§§¿Reservamos tu Suite Romântica?
+1483§§Shall we book your Safari II Suite?§§¿Reservamos tu Suite Safari II?
+1484§§Shall we book your Safari Suite?§§¿Reservamos tu Suite Safari?
+1485§§Shall we book your Savana Suite?§§¿Reservamos tu Suite Savana?
+1486§§Shall we book your Simba Safari Suite?§§¿Reservamos tu Suite Simba Safari?
+1487§§Shall we book your Terra Suite?§§¿Reservamos tu Suite Terra?
+1488§§Shall we book your Vanilla Suite?§§¿Reservamos tu Suite Vanilla?
+1497§§See the Água Suite§§Ver la Suite Água
+1498§§See the Amarula Suite§§Ver la Suite Amarula
+1499§§See the Irati Suite§§Ver la Suite Irati
+1500§§See the Romântica Suite§§Ver la Suite Romântica
+1501§§See the Savana Suite§§Ver la Suite Savana
+1502§§See the Terra Suite§§Ver la Suite Terra
+1503§§See the Vanilla Suite§§Ver la Suite Vanilla

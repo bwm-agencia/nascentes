@@ -73,22 +73,29 @@
     close();
     if (withdrew) { clearCookies(); location.reload(); }
   }
+  var CL = (document.documentElement.lang || 'pt').slice(0, 2);
+  var CT = {
+    pt: { lbl: 'Preferências de cookies', h: 'Cookies e privacidade', p: 'Usamos cookies para medir o uso do site e melhorar nossos anúncios. Você escolhe. Saiba mais na <a href="/politica-de-cookies">Política de Cookies</a> e na <a href="/politica-de-privacidade">Política de Privacidade</a>.', n: 'Necessários', nd: 'Guardam sua escolha de cookies. Sempre ativos.', e: 'Estatísticas', ed: 'Google Analytics: como o site é usado.', m: 'Marketing', md: 'Meta Pixel e anúncios: medir resultados das campanhas.', s: 'Salvar escolhas', r: 'Rejeitar', a: 'Aceitar todos', c: 'Personalizar' },
+    en: { lbl: 'Cookie preferences', h: 'Cookies and privacy', p: 'We use cookies to measure site usage and improve our ads. You choose. Learn more in the <a href="/politica-de-cookies">Cookie Policy</a> and the <a href="/politica-de-privacidade">Privacy Policy</a> (in Portuguese).', n: 'Necessary', nd: 'Store your cookie choice. Always active.', e: 'Statistics', ed: 'Google Analytics: how the site is used.', m: 'Marketing', md: 'Meta Pixel and ads: measure campaign results.', s: 'Save choices', r: 'Reject', a: 'Accept all', c: 'Customize' },
+    es: { lbl: 'Preferencias de cookies', h: 'Cookies y privacidad', p: 'Usamos cookies para medir el uso del sitio y mejorar nuestros anuncios. Tú eliges. Más información en la <a href="/politica-de-cookies">Política de Cookies</a> y la <a href="/politica-de-privacidade">Política de Privacidad</a> (en portugués).', n: 'Necesarias', nd: 'Guardan tu elección de cookies. Siempre activas.', e: 'Estadísticas', ed: 'Google Analytics: cómo se usa el sitio.', m: 'Marketing', md: 'Meta Pixel y anuncios: medir resultados de las campañas.', s: 'Guardar elecciones', r: 'Rechazar', a: 'Aceptar todas', c: 'Personalizar' }
+  };
+  var K = CT[CL] || CT.pt;
   function open(detail) {
     if (box) close();
     var cur = read() || { a: false, m: false };
     css();
     box = document.createElement('div');
-    box.id = 'cc'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Preferências de cookies');
+    box.id = 'cc'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', K.lbl);
     box.innerHTML =
-      '<h2>Cookies e privacidade</h2>' +
-      '<p>Usamos cookies para medir o uso do site e melhorar nossos anúncios. Você escolhe. Saiba mais na <a href="/politica-de-cookies">Política de Cookies</a> e na <a href="/politica-de-privacidade">Política de Privacidade</a>.</p>' +
+      '<h2>' + K.h + '</h2>' +
+      '<p>' + K.p + '</p>' +
       '<div id="ccd" hidden><fieldset>' +
-      '<label><input type="checkbox" checked disabled><span>Necessários<small>Guardam sua escolha de cookies. Sempre ativos.</small></span></label>' +
-      '<label><input type="checkbox" id="cca"' + (cur.a ? ' checked' : '') + '><span>Estatísticas<small>Google Analytics: como o site é usado.</small></span></label>' +
-      '<label><input type="checkbox" id="ccm"' + (cur.m ? ' checked' : '') + '><span>Marketing<small>Meta Pixel e anúncios: medir resultados das campanhas.</small></span></label>' +
-      '</fieldset><div class="r"><button type="button" id="ccs" class="p">Salvar escolhas</button></div></div>' +
-      '<div class="r" id="ccb"><button type="button" id="ccr">Rejeitar</button><button type="button" id="cco" class="p">Aceitar todos</button></div>' +
-      '<button type="button" class="l" id="ccp">Personalizar</button>';
+      '<label><input type="checkbox" checked disabled><span>' + K.n + '<small>' + K.nd + '</small></span></label>' +
+      '<label><input type="checkbox" id="cca"' + (cur.a ? ' checked' : '') + '><span>' + K.e + '<small>' + K.ed + '</small></span></label>' +
+      '<label><input type="checkbox" id="ccm"' + (cur.m ? ' checked' : '') + '><span>' + K.m + '<small>' + K.md + '</small></span></label>' +
+      '</fieldset><div class="r"><button type="button" id="ccs" class="p">' + K.s + '</button></div></div>' +
+      '<div class="r" id="ccb"><button type="button" id="ccr">' + K.r + '</button><button type="button" id="cco" class="p">' + K.a + '</button></div>' +
+      '<button type="button" class="l" id="ccp">' + K.c + '</button>';
     document.body.appendChild(box);
     var d = box.querySelector('#ccd'), b = box.querySelector('#ccb'), p = box.querySelector('#ccp');
     function showDetail() { d.hidden = false; b.hidden = true; p.hidden = true; }

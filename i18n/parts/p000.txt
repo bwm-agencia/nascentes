@@ -1,0 +1,130 @@
+0§§"Breakfast was very well served. We would definitely come back."§§"Desayuno muy bien servido. Sin duda volveríamos."
+1§§Can you take a quick look at this?§§¿Puedes verlo rapidito?
+2§§He proposed to me at the inn, I will never forget it.§§Él me pidió matrimonio en la posada, jamás lo olvidaré.
+3§§Just confirming for early tomorrow§§Solo confirmando para mañana temprano
+4§§=§§=
+5§§=§§=
+6§§© 2026 Pousada das Nascentes — All rights reserved - Developed by <a href="https://www.agenciabwm.com.br" target="_blank" rel="noopener" style="color:inherit; text-decoration:underline; text-underline-offset:2px;">Agência BWM</a>§§© 2026 Pousada das Nascentes — Todos los derechos reservados - Desarrollado por <a href="https://www.agenciabwm.com.br" target="_blank" rel="noopener" style="color:inherit; text-decoration:underline; text-underline-offset:2px;">Agência BWM</a>
+7§§<a href="/pacotes">Packages</a> / Birthday Month§§<a href="/pacotes">Paquetes</a> / Mes del cumpleañero
+8§§<a href="/pacotes">Packages</a> / Couples' Escape§§<a href="/pacotes">Paquetes</a> / Escapada para dos
+9§§<a href="/pacotes">Packages</a> / Stay 3, Pay 2§§<a href="/pacotes">Paquetes</a> / Quédate 3, paga 2
+10§§<a href="/pacotes">Packages</a> / Christmas 2026§§<a href="/pacotes">Paquetes</a> / Navidad 2026
+11§§<a href="/pacotes">Packages</a> / Spring Retreat§§<a href="/pacotes">Paquetes</a> / Refugio de Primavera
+12§§<a href="/pacotes">Packages</a> / New Year's Eve 2027§§<a href="/pacotes">Paquetes</a> / Fin de Año 2027
+13§§<b>Gabriela P.</b>, guest, on TripAdvisor§§<b>Gabriela P.</b>, huésped, en TripAdvisor
+14§§1 treat§§1 detalle de cortesía
+15§§1 special treat§§1 detalle especial
+16§§1 mini sparkling wine§§1 mini espumante
+17§§1 mini sparkling wine<small>to toast the start of your stay</small>§§1 mini espumante<small>para brindar al comenzar la estadía</small>
+18§§1 for each§§1 para cada uno
+19§§14 with a hydromassage tub and 4 with a chromotherapy soaking tub. All with air conditioning, minibar and private bathroom. Tell us which one caught your eye.§§14 con bañera de hidromasaje y 4 con ofurô con cromoterapia. Todas con aire acondicionado, frigobar y baño privado. Cuéntanos cuál te llamó más la atención.
+20§§14 suites with hydromassage§§14 suites con hidromasaje
+21§§14 suites with hydromassage to celebrate§§14 suites con hidromasaje para celebrar
+22§§14 themed suites, tub for two§§14 suites temáticas, bañera para dos
+23§§18 suites, each with its own mood§§18 suites, cada una con su propio ambiente
+24§§2 nights§§2 noches
+25§§2 nights + massage§§2 noches + masaje
+26§§2 nights with full breakfast§§2 noches con desayuno completo
+27§§2 nights in a themed suite with hydromassage or soaking tub, mini sparkling wine, bath salts, a treat and late check-out at 5 pm. R$ 1,270 per couple.§§2 noches en suite temática con hidromasaje u ofurô, mini espumante, sales de baño, un detalle y late check-out a las 17 h. R$ 1.270 la pareja.
+28§§2 nights in a themed suite with hydromassage<small>choose from 14 suites</small>§§2 noches en suite temática con hidromasaje<small>elige entre 14 suites</small>
+29§§2 nights in a themed suite for two<small>choose from 18 decorated suites</small>§§2 noches en suite temática para dos<small>elijan entre 18 suites decoradas</small>
+30§§2 nights in a themed suite, prepared for your arrival§§2 noches en suite temática, preparada para su llegada
+31§§2 nights in a themed suite<small>with hydromassage or chromotherapy soaking tub</small>§§2 noches en suite temática<small>con hidromasaje u ofurô con cromoterapia</small>
+32§§2 nights for two§§2 noches para dos
+33§§2 nights for two, breakfast included§§2 noches para dos, desayuno incluido
+34§§2 nights for two, with massage and breakfast§§2 noches para dos, con masaje y desayuno
+35§§Dec 23 to 27 · happy hour with draft beer on the night of Dec 24 · from <b>R$ 1,595</b>§§23 al 27/12 · happy hour con chopp la noche del 24/12 · desde <b>R$ 1.595</b>
+36§§23 km§§23 km
+37§§25% OFF§§25% OFF
+38§§25% OFF your stay<small>only for the birthday guest, during the birthday month</small>§§25% OFF en la estadía<small>solo para el cumpleañero, en el mes de su cumpleaños</small>
+39§§25% OFF only for the birthday guest of the month§§25% OFF solo para el cumpleañero del mes
+40§§25% OFF<small>only for the birthday guest, during the birthday month, on a 2-night package. Example: couple in the hydromassage suite, from R$ 1,380.00 to R$ 1,207.50. Excluding long holidays</small>§§25% OFF<small>solo para el cumpleañero, en el mes de su cumpleaños, en paquete de 2 noches. Ejemplo: pareja en suite con hidromasaje, de R$ 1.380,00 a R$ 1.207,50. Excepto fines de semana largos y feriados</small>
+41§§3 nights§§3 noches
+42§§3 nights: R$ 1,990§§3 noches: R$ 1.990
+43§§3 nights: R$ 2,410§§3 noches: R$ 2.410
+44§§3 nights: R$ 2,998§§3 noches: R$ 2.998
+45§§3 nights: R$ 3,800§§3 noches: R$ 3.800
+46§§3 nights for two§§3 noches para dos
+47§§3 nights, pay for 2§§3 noches, paga 2
+48§§3 or 4 nights§§3 o 4 noches
+49§§3 Falls§§3 Cascadas
+50§§3rd night free (no breakfast)§§3.ª noche gratis (sin desayuno)
+51§§3rd night free<small>on us, without breakfast</small>§§3.ª noche gratis<small>por nuestra cuenta, sin desayuno</small>
+52§§Optional 3rd breakfast<small>just ask, charged separately</small>§§3.er desayuno opcional<small>solo pídelo, se cobra aparte</small>
+53§§4 nights: R$ 2,550 (the 5th night is complimentary)§§4 noches: R$ 2.550 (la 5.ª noche es cortesía)
+54§§4 nights: R$ 2,930 (the 5th night is complimentary)§§4 noches: R$ 2.930 (la 5.ª noche es cortesía)
+55§§4 nights: R$ 3,300 (the 5th night is complimentary)§§4 noches: R$ 3.300 (la 5.ª noche es cortesía)
+56§§4 nights: R$ 3,920 (the 5th night is complimentary)§§4 noches: R$ 3.920 (la 5.ª noche es cortesía)
+57§§4 nights: R$ 4,140 (the 5th night is complimentary)§§4 noches: R$ 4.140 (la 5.ª noche es cortesía)
+58§§4 nights: R$ 4,480 (the 5th night is complimentary)§§4 noches: R$ 4.480 (la 5.ª noche es cortesía)
+59§§4 nights: R$ 5,200 (the 5th night is complimentary)§§4 noches: R$ 5.200 (la 5.ª noche es cortesía)
+60§§4 nights: R$ 6,380 (the 5th night is complimentary)§§4 noches: R$ 6.380 (la 5.ª noche es cortesía)
+61§§4 themed suites, chromotherapy soaking tub§§4 suites temáticas, ofurô con cromoterapia
+62§§50 liters of craft draft beer and clericot (wine punch) by the pool on Dec 24§§50 litros de chopp artesanal y clericó junto a la piscina el 24/12
+63§§50 liters of craft draft beer by the pool<small>courtesy of the inn on Dec 31</small>§§50 litros de chopp artesanal junto a la piscina<small>cortesía de la posada el 31/12</small>
+64§§50 liters of craft draft beer by the pool<small>courtesy of the inn for guests on the night of Dec 24</small>§§50 litros de chopp artesanal junto a la piscina<small>cortesía de la posada para los huéspedes de la noche del 24/12</small>
+65§§5th night with 4 nights§§5.ª noche con 4 noches
+66§§Water finds its way slowly. We learned that from it.§§El agua encuentra su camino despacio. Lo aprendimos de ella.
+67§§The round hydromassage tub for two is lined in the same Ubatuba green granite, with indirect lighting and a green glass shower enclosure. Sleeps up to three.§§La bañera de hidromasaje redonda, para dos personas, está revestida con el mismo granito verde Ubatuba, con iluminación indirecta y mampara de vidrio verde. Aloja hasta tres personas.
+68§§The box-spring bed has a pillow-top mattress. In the bathroom, a round hydromassage tub for two in golden desert granite, with indirect lighting. Sleeps up to three.§§La cama box tiene colchón pillow top. En el baño, bañera de hidromasaje redonda para dos personas en granito dorado del desierto, con iluminación indirecta. Aloja hasta tres personas.
+69§§The box-spring bed has 200-thread-count linens. In the bathroom, an individual soaking tub framed in exotic granite, a small skylight and a shower with blackout curtains.§§La cama box tiene ropa de cama de 200 hilos. En el baño, ofurô individual enmarcado en granito exótico, pequeña claraboya y ducha con cortinas blackout.
+70§§The bed is Super King with a pillow-top mattress. In the bathroom, a round tub for two in Indian black granite, with indirect lighting and a tempered-glass shower enclosure.§§La cama es Super King con colchón pillow top. En el baño, bañera redonda para dos personas en granito negro indio, con iluminación indirecta y mampara de vidrio templado.
+71§§The bed is Super King and the blue bathroom has a round hydromassage tub for two. The suite sleeps up to three.§§La cama es Super King y el baño azul tiene una bañera de hidromasaje redonda para dos personas. La suite aloja hasta tres personas.
+72§§Is the dinner included?§§¿La cena está incluida?
+73§§The stay§§La estadía
+74§§The experience§§La experiencia
+75§§The experience — Pousada das Nascentes§§La experiencia — Pousada das Nascentes
+76§§India in every detail§§La India en cada detalle
+77§§Your honeymoon starts here§§Su luna de miel comienza aquí
+78§§The largest suite at the inn§§La suite más grande de la posada
+79§§The largest suite at the inn, with a Super King bed§§La suite más grande de la posada, con cama Super King
+80§§Most couples' trips turn into a second to-do list§§La mayoría de los viajes en pareja se convierte en una segunda agenda
+81§§Is the massage really for both of us?§§¿El masaje es realmente para los dos?
+82§§Is the massage included?§§¿El masaje está incluido?
+83§§The table is already set<br><span class="accent">all that's missing is your reservation</span>§§La mesa ya está puesta<br><span class="accent">solo falta su reserva</span>
+84§§from§§desde
+85§§from R$§§desde R$
+86§§from, 2 nights in a double suite with soaking tub§§desde, 2 noches en suite doble con ofurô
+87§§from, 3 nights in a double suite with soaking tub, with dinner§§desde, 3 noches en suite doble con ofurô, con cena
+88§§from, 3 nights for two§§desde, 3 noches para dos
+89§§A few minutes from the waterfalls of Estância de Brotas§§A pocos minutos de las cascadas de la Estância de Brotas
+90§§The inn is very good, the room spacious, the bathroom too, and the hydromassage tub was wonderful. Breakfast was very well served. We would definitely come back.§§La posada es muy buena, la habitación espaciosa, el baño también, y el hidromasaje maravilloso. Desayuno muy bien servido. Sin duda volveríamos.
+91§§The inn is pet friendly for small animals. Let us know when booking so we can get everything ready.§§La posada admite mascotas pequeñas. Avísanos al reservar para preparar todo.
+92§§The inn is in the Patrimônio de São Sebastião da Serra district, in the heart of the Waterfall Circuit, far from the everyday bustle.§§La posada está en el barrio Patrimônio de São Sebastião da Serra, en el corazón del Circuito de las Cascadas, lejos del ajetreo diario.
+93§§The inn offers live music, 50 liters of craft draft beer by the pool on Dec 31 and a Prosecco per suite.§§La posada ofrece música en vivo, 50 litros de chopp artesanal junto a la piscina el 31/12 y un Prosecco por habitación.
+94§§The offer applies to the 14 themed suites with a hydromassage tub.§§La promoción es válida para las 14 suites temáticas con bañera de hidromasaje.
+95§§The offer applies to the themed suites with a hydromassage tub. All with air conditioning, minibar and private bathroom.§§La promoción es válida para las suites temáticas con bañera de hidromasaje. Todas con aire acondicionado, frigobar y baño privado.
+96§§The meeting that could have been an email§§La reunión que podía ser un correo
+97§§The Água Suite is decorated in blue, with many mandalas that hold the eye and bring harmony and peace. Jung associated mandalas with the idea of a safe refuge. The room has a white Provençal sideboard, a Tiffany lamp, blue cushions and a blue granite counter.§§La Suite Água está decorada en azul, con muchas mandalas que atrapan la mirada y traen armonía y paz. Jung relacionaba las mandalas con la idea de un refugio seguro. La habitación tiene aparador blanco provenzal, lámpara Tiffany, cojines azules y repisa de granito azul.
+98§§The Amarula Suite blends nature and comfort, with typical African savanna décor. Embossed cushions, a sofa and decorative throws create the ideal atmosphere for a couple's harmony and the peace we all look for day to day.§§La Suite Amarula mezcla naturaleza y confort, con decoración típica de la sabana africana. Cojines en relieve, sofá y mantas decorativas crean el ambiente ideal para la armonía de la pareja y la paz que buscamos en el día a día.
+99§§The Bartira Suite has an Indigenous appeal, with a dreamcatcher on the ceiling facing the bed and pastel cushions that bring warmth. The tub is built into the floor, surrounded by velvety rugs, with a small shelf for salts, scented oils and incense.§§La Suite Bartira tiene un aire indígena, con un atrapasueños en el techo frente a la cama y cojines en tonos pastel que dan calidez. La bañera está empotrada en el piso, rodeada de alfombras aterciopeladas, con un pequeño estante para sales, aceites perfumados e inciensos.
+100§§The Fogo Suite was designed for those who live intensely. Red, the color of courage and human warmth, blends with nude tones in the paintings, rugs, Indian pieces and the reading armchair, with a golden desert granite counter.§§La Suite Fogo fue pensada para quienes viven con intensidad. El rojo, color del coraje y del calor humano, se mezcla con el nude en los cuadros, alfombras, piezas indias y el sillón de descanso, con repisa de granito dorado del desierto.
+101§§The Indiana Suite takes you to a country of unique cultures and rituals, with abundance and richness in the décor. Everything is inspired by Rama and Sita, symbols of honesty, loyalty and gentleness, with imported golden bedspreads and cushions and plenty of sparkle in the details.§§La Suite Indiana lo lleva a un país de culturas y ritos únicos, con abundancia y riqueza en la decoración. Todo está inspirado en Rama y Sita, símbolos de honestidad, lealtad y docilidad, con colchas y cojines importados en tono dorado y mucho brillo en los detalles.
+102§§The suite is already ready§§La suite ya está lista
+103§§The suite already prepared§§La suite ya preparada
+104§§The Maria Bonita Suite is the largest room at Pousada das Nascentes. Decorated throughout with eco-friendly reclaimed wood furniture, love seats, handmade throws and wicker pieces, it brings the lightness of a simple place and plenty of space to rest.§§La Suite Maria Bonita es la habitación más grande de la Pousada das Nascentes. Toda decorada con muebles de madera de demolición ecológica, sillones de dos plazas, mantas artesanales y piezas de mimbre, trae la ligereza de un lugar sencillo y mucho espacio para descansar.
+105§§The Orquídea Terra Suite is decorated in nude tones, associated with delicacy and luxury. On the wooden ceiling, several dreamcatchers revitalize the energy. The décor includes cushions, mirrors and a solid wood sideboard.§§La Suite Orquídea Terra está decorada en tonos nude, asociados a la delicadeza y al lujo. En el techo de madera, varios atrapasueños revitalizan las energías. La decoración tiene cojines, espejos y aparador de madera maciza.
+106§§The Romântica Suite is dedicated to one of the most beautiful feelings there is. Decorated in shades of pink, it is the ideal place for a honeymoon or for those who enjoy the sweetness of a clean, romantic room full of details: cushions, sofa, throws, rugs, sideboard and lamp.§§La Suite Romântica está dedicada a uno de los sentimientos más bonitos que existen. Decorada en tonos rosados, es el lugar ideal para una luna de miel o para quienes aprecian la dulzura de una habitación limpia y romántica, llena de detalles: cojines, sofá, mantas, alfombras, aparador y lámpara.
+107§§The Safari Suite brings the spirit of the African savannas into Pousada das Nascentes. The décor bets on prints that recall animal hides, a canopy bed, earthy tones and plenty of cushions, creating a space that is both cozy and full of personality.§§La Suite Safari traduce el espíritu de las sabanas africanas dentro de la Pousada das Nascentes. La decoración apuesta por estampados que recuerdan la piel de los animales, cama con dosel, tonos terrosos y muchos cojines, creando un ambiente a la vez acogedor y lleno de personalidad.
+108§§The Savana Suite brings the feeling of freedom of the African savannas, far from the everyday bustle. The black-and-white décor recalls zebra stripes and alludes to wild animals, with chairs, a white Siena granite counter, throws, rugs and cushions.§§La Suite Savana trae la sensación de libertad de las sabanas africanas, lejos del ajetreo diario. La decoración en blanco y negro recuerda las rayas de la cebra y alude a los animales salvajes, con sillas, repisa de granito blanco Siena, mantas, alfombras y cojines.
+109§§The Simba Safari Suite is for those who love the exotic and the charm of a canopy bed. The décor references animal hides, with wicker objects and golden details reminiscent of jaguars, a sofa, throws, sisal rugs, sideboards and paintings.§§La Suite Simba Safari es para quienes disfrutan lo exótico y el encanto de una cama con dosel. La decoración hace referencia a la piel de los animales, con objetos de mimbre y detalles dorados que recuerdan a los jaguares, sofá, mantas, alfombras de sisal, aparadores y cuadros.
+110§§The Vanilla Suite was decorated in vanilla tones to bring tranquility, with a clean atmosphere full of good energy. The bed has many cushions and a pillow-top mattress, and the room has two wicker chairs and embroidered Indian rugs on the wall.§§La Suite Vanilla fue decorada en tonos vainilla para traer tranquilidad, con un ambiente limpio y lleno de buenas energías. La cama tiene muchos cojines y colchón pillow top, la habitación tiene dos sillas de mimbre y alfombras indias bordadas en la pared.
+111§§The third night is on us<br><span class="accent">book yours now</span>§§La tercera noche corre por nuestra cuenta<br><span class="accent">reserva la tuya ya</span>
+112§§Victória came with her boyfriend to celebrate her birthday. He asked us to decorate the suite with roses and hearts, and that's where he proposed.§§Victória vino con su novio a celebrar su cumpleaños. Él pidió decorar la suite con rosas y corazones, y fue ahí donde le hizo la propuesta.
+113§§The countdown is on<br><span class="accent">secure your suite</span>§§Se acerca el cambio de año<br><span class="accent">asegura tu suite</span>
+114§§Lamp§§Lámpara
+115§§Open catalog <span class="arrow">→</span>§§Abrir catálogo <span class="arrow">→</span>
+116§§Open menu§§Abrir menú
+117§§Open in Google Maps§§Abrir en Google Maps
+118§§Open in Waze§§Abrir en Waze
+119§§Access to the pool and sauna§§Acceso a la piscina y al sauna
+120§§Finding the sunset for the photo§§Buscar el atardecer para la foto
+121§§Sleeps up to 3 guests§§Aloja hasta 3 personas
+122§§Accommodations§§Alojamientos
+123§§Cozy time for two, by candlelight§§Intimidad para dos, a la luz de las velas
+124§§Cozy time for two, by candlelight. Made for couples in love at Pousada das Nascentes, in Brotas.§§Intimidad para dos, a la luz de las velas. Hecha para parejas enamoradas en la Pousada das Nascentes, en Brotas.
+125§§Waking up early for the hike§§Madrugar para la caminata
+126§§Extras for your suite§§Adicionales para su suite
+127§§Água§§Água
+128§§Hot water, silence, a pool surrounded by forest and check-out only at 5 pm. If the answer to "what shall we do today?" is nothing, the package has delivered exactly what it promised.§§Agua caliente, silencio, piscina rodeada de selva y el check-out recién a las 17 h. Si la respuesta a "¿qué hacemos hoy?" es nada, el paquete cumplió exactamente lo que prometió.
+129§§Some of the couples' favorites. All 18 themed suites can receive the romantic decoration.§§Algunas de las preferidas de las parejas. Las 18 suites temáticas pueden recibir la decoración romántica.

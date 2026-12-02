@@ -2,10 +2,23 @@
 // Availability bar
 // ---------- Calendário de disponibilidade ----------
 (function(){
-  const MES=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
-  const MES3=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
-  const SEM=['D','S','T','Q','Q','S','S'];
-  const SEM3=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+  const LANG=((document.documentElement.lang||'pt').slice(0,2));
+  const T={
+    pt:{MES:['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'],MES3:['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'],SEM:['D','S','T','Q','Q','S','S'],SEM3:['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'],
+      in:X.in,out:X.out,pickIn:'Escolha a data de entrada',pickOut:'Agora, a data de saída',night:'noite',nights:'noites',to:'a',entry:'Entrada',
+      needIn:'Escolha a data de entrada para continuar.',needOut:'Escolha a data de saída para continuar.',
+      wa:(a,b,n,u)=>`Olá! Gostaria de verificar a disponibilidade para:\n\n• Check-in: ${a}\n• Check-out: ${b}\n• ${n} ${u}\n\nPodem me ajudar?`},
+    en:{MES:['January','February','March','April','May','June','July','August','September','October','November','December'],MES3:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],SEM:['S','M','T','W','T','F','S'],SEM3:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],
+      in:'Check-in Date',out:'Check-out Date',pickIn:'Choose the check-in date',pickOut:'Now, the check-out date',night:'night',nights:'nights',to:'to',entry:'Check-in',
+      needIn:'Choose the check-in date to continue.',needOut:'Choose the check-out date to continue.',
+      wa:(a,b,n,u)=>`Hello! I would like to check availability for:\n\n• Check-in: ${a}\n• Check-out: ${b}\n• ${n} ${u}\n\nCan you help me?`},
+    es:{MES:['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'],MES3:['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'],SEM:['D','L','M','X','J','V','S'],SEM3:['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'],
+      in:'Fecha de entrada',out:'Fecha de salida',pickIn:'Elige la fecha de entrada',pickOut:'Ahora, la fecha de salida',night:'noche',nights:'noches',to:'al',entry:'Entrada',
+      needIn:'Elige la fecha de entrada para continuar.',needOut:'Elige la fecha de salida para continuar.',
+      wa:(a,b,n,u)=>`¡Hola! Me gustaría verificar la disponibilidad para:\n\n• Check-in: ${a}\n• Check-out: ${b}\n• ${n} ${u}\n\n¿Pueden ayudarme?`}
+  };
+  const X=T[LANG]||T.pt;
+  const {MES,MES3,SEM,SEM3}=X;
   const pop=document.getElementById('cal-pop'), months=document.getElementById('cal-months');
   const fIn=document.getElementById('checkin-field'), fOut=document.getElementById('checkout-field');
   const hint=document.getElementById('cal-hint'), sum=document.getElementById('cal-summary'), msg=document.getElementById('avail-msg');
@@ -14,15 +27,15 @@
   const same=(a,b)=>a&&b&&a.getTime()===b.getTime();
   const nights=()=>ci&&co?Math.round((co-ci)/864e5):0;
   const longF=d=>`${SEM3[d.getDay()]}, ${String(d.getDate()).padStart(2,'0')} ${MES3[d.getMonth()]} ${d.getFullYear()}`;
-  const brF=d=>`${String(d.getDate()).padStart(2,'0')}/${String(d.getMonth()+1).padStart(2,'0')}/${d.getFullYear()}`;
+  const brF=d=>LANG==='en'?`${MES3[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}`:`${String(d.getDate()).padStart(2,'0')}/${String(d.getMonth()+1).padStart(2,'0')}/${d.getFullYear()}`;
   const nMonths=()=>window.innerWidth>=760?2:1;
   function labels(){
-    document.getElementById('checkin-label').textContent=ci?longF(ci):'Data de Entrada';
-    document.getElementById('checkout-label').textContent=co?longF(co):'Data de Saída';
+    document.getElementById('checkin-label').textContent=ci?longF(ci):X.in;
+    document.getElementById('checkout-label').textContent=co?longF(co):X.out;
     fIn.classList.toggle('filled',!!ci); fOut.classList.toggle('filled',!!co);
     fIn.classList.toggle('active',!pop.hidden&&picking==='in'); fOut.classList.toggle('active',!pop.hidden&&picking==='out');
-    hint.textContent=picking==='in'?'Escolha a data de entrada':'Agora, a data de saída';
-    sum.textContent=ci&&co?`${nights()} ${nights()>1?'noites':'noite'} · ${brF(ci)} a ${brF(co)}`:(ci?`Entrada ${brF(ci)}`:'');
+    hint.textContent=picking==='in'?X.pickIn:X.pickOut;
+    sum.textContent=ci&&co?`${nights()} ${nights()>1?X.nights:X.night} · ${brF(ci)} ${X.to} ${brF(co)}`:(ci?`${X.entry} ${brF(ci)}`:'');
   }
   function render(){
     months.innerHTML='';
@@ -74,9 +87,9 @@
   window.addEventListener('resize',()=>{ if(!pop.hidden) render(); });
   document.getElementById('avail-submit').addEventListener('click',e=>{
     e.stopPropagation();
-    if(!ci||!co){ msg.textContent=!ci?'Escolha a data de entrada para continuar.':'Escolha a data de saída para continuar.'; msg.hidden=false; open(!ci?'in':'out'); return; }
+    if(!ci||!co){ msg.textContent=!ci?X.needIn:X.needOut; msg.hidden=false; open(!ci?'in':'out'); return; }
     const n=nights();
-    const text=`Olá! Gostaria de verificar a disponibilidade para:\n\n• Check-in: ${longF(ci)}\n• Check-out: ${longF(co)}\n• ${n} ${n>1?'noites':'noite'}\n\nPodem me ajudar?`;
+    const text=X.wa(longF(ci),longF(co),n,n>1?X.nights:X.night);
     // Medição: este botão abre o WhatsApp por script (não é um link), então avisa o GTM e o Pixel aqui
     window.dataLayer=window.dataLayer||[];
     window.dataLayer.push({event:'whatsapp_click',page_type:'home',item_name:'',button_location:'disponibilidade',link_text:'Continuar',nights:n});

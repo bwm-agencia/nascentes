@@ -43,12 +43,13 @@ document.querySelectorAll('.btn-details').forEach(btn => {
   btn.addEventListener('click', () => {
     const tile = btn.closest('.suite-tile');
     suiteModalImg.src = tile.dataset.img;
-    suiteModalImg.alt = 'Suíte ' + tile.dataset.name;
+    var _L=(document.documentElement.lang||'pt').slice(0,2);
+    suiteModalImg.alt = (_L==='en'?'':_L==='es'?'Suite ':'Suíte ')+ tile.dataset.name + (_L==='en'?' Suite':'');
     suiteModalAmenity.textContent = tile.dataset.amenity;
     suiteModalName.textContent = tile.dataset.name;
     suiteModalSlogan.textContent = tile.dataset.slogan;
     suiteModalDesc.textContent = tile.dataset.desc;
-    suiteModalBook.href = 'https://api.whatsapp.com/send?phone=5514991797722&text=' + encodeURIComponent('Olá! Gostaria de reservar a Suíte ' + tile.dataset.name + '.');
+    suiteModalBook.href = 'https://api.whatsapp.com/send?phone=5514991797722&text=' + encodeURIComponent(_L==='en'?'Hello! I would like to book the '+tile.dataset.name+' Suite.':_L==='es'?'¡Hola! Me gustaría reservar la Suite '+tile.dataset.name+'.':'Olá! Gostaria de reservar a Suíte ' + tile.dataset.name + '.');
     suiteModalOverlay.classList.add('open');
     document.body.style.overflow = 'hidden';
   });

@@ -28,6 +28,7 @@ const links = [
         <li><a href={l.href} class={l.natal ? 'nav-natal' : undefined} data-fim={l.natal ? NATAL_FIM : undefined} style={active === l.href ? 'color:var(--amber-soft);' : undefined}>{l.label}</a></li>
       ))}
     </ul>
+    <div class="lang-switch" role="group" aria-label="Idioma"><a href="/" lang="pt" aria-current="true">PT</a><a href="/en/" lang="en">EN</a><a href="/es/" lang="es">ES</a></div>
     <a class="cta-glow cta-glow--small" href={whatsappUrl} target="_blank" rel="noopener">Reservar</a>
     <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -37,8 +38,17 @@ const links = [
 <nav class="fullnav">
   {links.map((l) => <a href={l.href} class={l.natal ? 'nav-natal' : undefined} data-fim={l.natal ? NATAL_FIM : undefined}>{l.label}</a>)}
   <a class="cta-glow" href={whatsappUrl} target="_blank" rel="noopener">Reservar</a>
+  <div class="lang-switch" role="group" aria-label="Idioma"><a href="/" lang="pt" aria-current="true">PT</a><a href="/en/" lang="en">EN</a><a href="/es/" lang="es">ES</a></div>
 </nav>
 <style is:global>
+.lang-switch{ display:inline-flex; align-items:center; gap:2px; padding:3px; border:1px solid rgba(243,237,226,.28); border-radius:999px; background:rgba(26,12,8,.38); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
+.lang-switch a{ padding:5px 9px; border-radius:999px; font-size:.68rem; font-weight:700; letter-spacing:.08em; color:rgba(243,237,226,.85); line-height:1; }
+.lang-switch a:hover{ color:#fff; }
+.lang-switch a[aria-current]{ background:rgba(242,200,121,.18); color:#F2C879; }
+.topbar-right .lang-switch{ margin-right:2px; }
+.fullnav .lang-switch{ margin-top:26px; align-self:center; }
+.fullnav .lang-switch a{ font-size:.85rem; padding:8px 14px; }
+@media (min-width:1101px) and (max-width:1340px){ .topbar-right .lang-switch a{ padding:5px 7px; } }
 .nav-links a.nav-natal, .fullnav a.nav-natal{ background:linear-gradient(135deg,#F2C879,#E8A84C); color:#0B0607 !important; padding:5px 12px !important; border-radius:999px; font-weight:800; letter-spacing:.08em; }
 .nav-links a.nav-natal::after{ display:none; }
 .fullnav a.nav-natal{ display:inline-block; }
