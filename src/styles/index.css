@@ -185,8 +185,8 @@ section{ position:relative; }
 /* ---------- Hero ---------- */
 .hero{
   position:relative;
-  height: 100svh;
-  min-height: 640px;
+  /* altura mínima (não fixa): em telas baixas o hero cresce em vez de empurrar o texto para baixo do menu */
+  min-height: max(100svh, 640px);
   display:flex;
   align-items:flex-end;
   overflow:hidden;
@@ -209,7 +209,7 @@ section{ position:relative; }
   max-width: var(--max);
   margin:0 auto;
   width:100%;
-  padding: 0 var(--pad) 100px;
+  padding: 170px var(--pad) 100px;
 }
 .hero-copy h1{
   font-size: clamp(2.6rem, 7vw, 5.6rem);
@@ -851,3 +851,6 @@ section{ position:relative; }
 .topbar:has(~ .fullnav.open){ background:var(--ink); }
 .topbar:has(~ .fullnav.open) .logo-vertical{ display:none; }
 .topbar:has(~ .fullnav.open) .logo-horizontal{ display:block; }
+
+/* Dica de rolagem: some no celular, onde ela cobria a faixa do Natal e o botão */
+@media (max-width:640px){ .scroll-hint{ display:none; } .hero-copy{ padding-bottom:56px; } }
