@@ -38,7 +38,6 @@ const links = [
 <nav class="fullnav">
   {links.map((l) => <a href={l.href} class={l.natal ? 'nav-natal' : undefined} data-fim={l.natal ? NATAL_FIM : undefined}>{l.label}</a>)}
   <a class="cta-glow" href={whatsappUrl} target="_blank" rel="noopener">Reservar</a>
-  <div class="lang-switch" role="group" aria-label="Idioma"><a href="/" lang="pt" aria-current="true">PT</a><a href="/en/" lang="en">EN</a><a href="/es/" lang="es">ES</a></div>
 </nav>
 <style is:global>
 .lang-switch{ display:inline-flex; align-items:center; gap:2px; padding:3px; border:1px solid rgba(243,237,226,.28); border-radius:999px; background:rgba(26,12,8,.38); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
@@ -55,9 +54,8 @@ const links = [
 @media (max-width:900px){
   nav.fullnav{ gap:12px !important; padding:96px 24px 28px !important; }
   nav.fullnav a:not(.cta-glow):not(.nav-natal){ font-size:clamp(1.4rem,6.2vw,1.75rem) !important; line-height:1.15; }
-  nav.fullnav a.nav-natal{ font-size:1.15rem !important; padding:4px 14px !important; }
-  nav.fullnav .cta-glow{ margin-top:4px; }
-  nav.fullnav .lang-switch{ margin-top:12px; }
+  nav.fullnav a.nav-natal{ font-size:1rem !important; padding:3px 14px !important; margin:2px 0; }
+  nav.fullnav .cta-glow{ margin-top:10px; font-family:var(--sans,inherit) !important; font-style:normal !important; font-size:1rem !important; font-weight:700; letter-spacing:.04em; padding:14px 38px !important; width:auto; }
 }
 </style>
 <script is:inline>
