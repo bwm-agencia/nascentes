@@ -11,6 +11,8 @@ interface Props {
   script?: string;
 }
 const { title, headExtra = '', script } = Astro.props;
+// versão do build: muda a cada publicação e força o navegador a baixar o JS novo
+const buildVersion = Date.now().toString(36);
 
 // --- caminho limpo (sem .html) ---
 let path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '/');
@@ -145,6 +147,6 @@ try{var c=JSON.parse(localStorage.getItem('nascentes_consent_v1')||'null');if(c)
 <slot />
 <script is:inline src="/js/consent.js" defer data-gtm={tracking.gtmId} data-pixel={tracking.metaPixelId}></script>
 <script is:inline src="/js/track.js" defer></script>
-{script && <script is:inline src={script} defer></script>}
+{script && <script is:inline src={`${script}?v=${buildVersion}`} defer></script>}
 </body>
 </html>
