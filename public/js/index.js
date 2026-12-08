@@ -5,7 +5,7 @@
   const LANG=((document.documentElement.lang||'pt').slice(0,2));
   const T={
     pt:{MES:['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'],MES3:['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'],SEM:['D','S','T','Q','Q','S','S'],SEM3:['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'],
-      in:X.in,out:X.out,pickIn:'Escolha a data de entrada',pickOut:'Agora, a data de saída',night:'noite',nights:'noites',to:'a',entry:'Entrada',
+      in:'Data de Entrada',out:'Data de Saída',pickIn:'Escolha a data de entrada',pickOut:'Agora, a data de saída',night:'noite',nights:'noites',to:'a',entry:'Entrada',
       needIn:'Escolha a data de entrada para continuar.',needOut:'Escolha a data de saída para continuar.',
       wa:(a,b,n,u)=>`Olá! Gostaria de verificar a disponibilidade para:\n\n• Check-in: ${a}\n• Check-out: ${b}\n• ${n} ${u}\n\nPodem me ajudar?`},
     en:{MES:['January','February','March','April','May','June','July','August','September','October','November','December'],MES3:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],SEM:['S','M','T','W','T','F','S'],SEM3:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],
