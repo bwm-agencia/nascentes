@@ -58,7 +58,7 @@ resumo:
   valor: Temática, com hidro ou ofurô
 - rotulo: Check-out
   valor: Até as 17h
-validade: Válido até 20 de dezembro, exceto feriados
+validade: Não válido de 20 de dezembro a 05 de janeiro, nem em feriados
 legendaCafe: Servido nas duas manhãs
 brotas:
   etiqueta: Brotas está aqui do lado
@@ -113,7 +113,7 @@ faq:
 - pergunta: O check-out é mesmo às 17h?
   resposta: É. O late check-out está incluído, sem custo adicional. Vocês têm a tarde inteira do último dia.
 - pergunta: Para quais datas o pacote é válido?
-  resposta: As datas disponíveis são confirmadas na hora pelo WhatsApp. Feriados e datas especiais têm pacotes próprios.
+  resposta: As datas disponíveis são confirmadas na hora pelo WhatsApp. O pacote não é válido de 20 de dezembro a 05 de janeiro, nem em feriados e datas especiais, que têm pacotes próprios.
 - pergunta: Dá para ficar mais noites?
   resposta: Dá. Chame a gente no WhatsApp e montamos a estadia com as datas de vocês.
 - pergunta: Posso levar meu pet?

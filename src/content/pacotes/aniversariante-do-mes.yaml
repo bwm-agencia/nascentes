@@ -51,7 +51,7 @@ resumo:
   valor: Com hidromassagem
 - rotulo: Não vale
   valor: Em feriados prolongados
-validade: Exceto feriados prolongados
+validade: Exceto feriados prolongados. Não válido de 20 de dezembro a 05 de janeiro
 legendaCafe: Servido todas as manhãs da estadia
 brotas:
   etiqueta: Aventura ou descanso
@@ -83,6 +83,7 @@ passos:
   - Pacote de 2 diárias
   - Apenas suítes com hidromassagem
   - Exceto feriados prolongados
+  - Não válido de 20 de dezembro a 05 de janeiro
 suitesFiltro: hidro
 suitesTitulo: 14 suítes com hidromassagem para comemorar
 suitesTexto: A promoção vale para as suítes temáticas com banheira de hidromassagem. Todas com ar-condicionado, frigobar e banheiro privativo.
@@ -96,7 +97,7 @@ faq:
 - pergunta: Vale para qualquer suíte?
   resposta: A promoção vale para as 14 suítes temáticas com banheira de hidromassagem.
 - pergunta: Vale em feriados?
-  resposta: Não. A promoção não é válida em feriados prolongados, que têm pacotes próprios.
+  resposta: Não. A promoção não é válida em feriados prolongados, que têm pacotes próprios, nem de 20 de dezembro a 05 de janeiro.
 - pergunta: Quais as formas de pagamento?
   resposta: 'Duas opções: 50% no ato da reserva como sinal e o restante no check-out, podendo ser parcelado no cartão de crédito; ou 4x no cartão de crédito no ato da reserva, por link de pagamento.'
 - pergunta: Há taxas adicionais?
@@ -116,6 +117,7 @@ cardItens:
 - 25% OFF somente para o aniversariante do mês
 - Pacote de 2 diárias
 - Exceto feriados prolongados
+- Não válido de 20 de dezembro a 05 de janeiro
 - Suítes com hidromassagem
 - Café da manhã, Wi-Fi e estacionamento
 - Solicite via WhatsApp, telefone ou e-mail

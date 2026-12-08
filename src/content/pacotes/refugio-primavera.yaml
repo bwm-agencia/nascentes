@@ -60,7 +60,7 @@ resumo:
   valor: Nas duas manhãs
 - rotulo: Check-out
   valor: Até as 17h
-validade: Válido até 20 de dezembro, exceto feriados
+validade: Não válido de 20 de dezembro a 05 de janeiro, nem em feriados
 legendaCafe: Servido nas duas manhãs
 brotas:
   etiqueta: Brotas fica aqui do lado
@@ -111,7 +111,7 @@ faq:
 - pergunta: A massagem está incluída?
   resposta: Neste pacote, não. Ela pode ser adicionada como diferencial (consulte valores). Se a ideia é já ter massagem para os dois, o pacote Escapada a dois inclui uma sessão para cada um.
 - pergunta: Para quais datas o pacote é válido?
-  resposta: As datas disponíveis são confirmadas na hora pelo WhatsApp. Feriados e datas especiais têm pacotes próprios.
+  resposta: As datas disponíveis são confirmadas na hora pelo WhatsApp. O pacote não é válido de 20 de dezembro a 05 de janeiro, nem em feriados e datas especiais, que têm pacotes próprios.
 - pergunta: Dá para ficar mais noites?
   resposta: Dá. Chame a gente no WhatsApp e montamos a estadia com as datas de vocês.
 - pergunta: Posso levar meu pet?
