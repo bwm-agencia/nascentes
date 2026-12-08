@@ -6,12 +6,10 @@ import '../styles/links.css';
 import { listPacotes, img } from '../lib/content';
 import { whatsapp, business } from '../config/site';
 
-// UTMs: mesmo source/medium que o próprio Instagram aplica no link da bio (ig / social),
-// para o GA4 juntar tudo em "Organic Social". O que muda é a campanha e o botão (utm_content).
-const utm = (botao: string) => `utm_source=ig&utm_medium=social&utm_campaign=link_na_bio&utm_content=${botao}`;
-const interno = (caminho: string, botao: string) => `${caminho}?${utm(botao)}`;
+// Links sem UTM: o Instagram já identifica a origem (ig / social) por conta própria.
+const interno = (caminho: string, _botao: string) => caminho;
 const msg = 'Olá! Vim pelo Instagram e gostaria de consultar valores e disponibilidade.';
-const zap = (botao: string) => `https://api.whatsapp.com/send?phone=${whatsapp}&text=${encodeURIComponent(msg)}&${utm(botao)}`;
+const zap = (_botao: string) => `https://api.whatsapp.com/send?phone=${whatsapp}&text=${encodeURIComponent(msg)}`;
 
 const todos = await listPacotes();
 const pacotes = [...todos.filter((p) => p.entry.destaqueTopo), ...todos.filter((p) => !p.entry.destaqueTopo)].slice(0, 4);
