@@ -1,20 +1,8 @@
 ---
-// Barra fixa de reservas (celular), botão flutuante do WhatsApp (desktop) e menu em folha (celular).
+// Barra fixa de reservas (celular) e botão flutuante do WhatsApp (desktop).
 import { whatsappUrl } from '../config/site';
-import { navLinks, NATAL_FIM } from '../config/nav';
 
-const links = navLinks();
 const WA = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z';
-const icons: Record<string, string> = {
-  '/pacotes': '<path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/>',
-  '/pacotes/natal-2026': '<polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>',
-  '/suites': '<path d="M3 19v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8M3 16h18M3 19v1.5M21 19v1.5M7 9V7a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v2"/>',
-  '/experiencia': '<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>',
-  '/cafe-da-manha': '<path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/>',
-  '/lua-de-mel': '<path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>',
-  '/blog': '<circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>',
-  '/localizacao': '<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
-};
 ---
 <!-- Botão flutuante do WhatsApp (desktop) -->
 <a class="wa-float" href={whatsappUrl} target="_blank" rel="noopener" data-loc="botao_flutuante" aria-label="Reservar pelo WhatsApp">
@@ -24,7 +12,7 @@ const icons: Record<string, string> = {
 
 <!-- Barra fixa de reservas (celular) -->
 <div class="mdock" id="mdock">
-  <button type="button" class="mdock-menu" id="mdock-menu" aria-haspopup="dialog" aria-expanded="false" aria-controls="msheet">
+  <button type="button" class="mdock-menu" id="mdock-menu" aria-expanded="false">
     <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
     <span>Menu</span>
   </button>
@@ -34,75 +22,25 @@ const icons: Record<string, string> = {
   </a>
 </div>
 
-<!-- Menu em folha (celular) -->
-<div class="msheet" id="msheet" role="dialog" aria-modal="true" aria-label="Menu" hidden>
-  <div class="msheet-backdrop" data-close></div>
-  <div class="msheet-panel" id="msheet-panel">
-    <div class="msheet-grab" aria-hidden="true"></div>
-    <div class="msheet-head">
-      <span class="msheet-title">Menu</span>
-      <button type="button" class="msheet-close" data-close aria-label="Fechar">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
-      </button>
-    </div>
-    <nav class="msheet-grid">
-      {links.map((l) => (
-        <a href={l.href} class={'msheet-tile' + (l.natal ? ' msheet-natal nav-natal-tile' : '')} data-fim={l.natal ? NATAL_FIM : undefined}>
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={icons[l.href] ?? ''}></svg>
-          <span>{l.label}</span>
-        </a>
-      ))}
-    </nav>
-    <a class="msheet-wa" href={whatsappUrl} target="_blank" rel="noopener" data-loc="menu_mobile">
-      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor"><path d={WA}/></svg>
-      <span>Reservar pelo WhatsApp</span>
-    </a>
-    <div class="lang-switch" role="group" aria-label="Idioma"><a href="/" lang="pt" aria-current="true">PT</a><a href="/en/" lang="en">EN</a><a href="/es/" lang="es">ES</a></div>
-  </div>
-</div>
-
 <style is:global>
-.wa-float,.mdock,.msheet{font-family:var(--sans,'Manrope',system-ui,sans-serif)}
+.wa-float,.mdock{font-family:var(--sans,'Manrope',system-ui,sans-serif)}
 /* ---- botão flutuante (desktop) ---- */
 .wa-float{position:fixed;right:24px;bottom:24px;z-index:140;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#138A45;color:#fff;box-shadow:0 8px 26px rgba(0,0,0,.4),0 0 0 1px rgba(255,255,255,.12) inset;transition:transform .25s ease,box-shadow .25s ease}
 .wa-float:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 12px 32px rgba(0,0,0,.5),0 0 28px rgba(19,138,69,.55)}
-.wa-float:focus-visible,.mdock a:focus-visible,.mdock button:focus-visible,.msheet a:focus-visible,.msheet button:focus-visible{outline:2px solid #F2C879;outline-offset:3px}
+.wa-float:focus-visible,.mdock a:focus-visible,.mdock button:focus-visible{outline:2px solid #F2C879;outline-offset:3px}
 .wa-float-tip{position:absolute;right:72px;top:50%;transform:translateY(-50%) translateX(6px);white-space:nowrap;background:#1b0d0e;color:#F3EDE2;border:1px solid rgba(242,200,121,.35);border-radius:999px;padding:8px 14px;font-size:.82rem;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease}
 .wa-float:hover .wa-float-tip,.wa-float:focus-visible .wa-float-tip{opacity:1;transform:translateY(-50%)}
 @media (prefers-reduced-motion:no-preference){.wa-float::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(19,138,69,.7);animation:waPulse 2.8s ease-out infinite}@keyframes waPulse{0%{transform:scale(1);opacity:.8}70%,100%{transform:scale(1.55);opacity:0}}}
-/* ---- barra e menu (celular) ---- */
-.mdock,.msheet{display:none}
+/* ---- barra de reservas (celular) ---- */
+.mdock{display:none}
 @media (max-width:900px){
   .wa-float{display:none}
   body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
   body.no-mdock{padding-bottom:0}
-  body.no-mdock .mdock{display:none}
+  body.no-mdock .mdock,.mdock[hidden]{display:none}
+  body:has(.fullnav.open) #cc{visibility:hidden}
   .mdock{display:flex;gap:10px;align-items:stretch;position:fixed;left:0;right:0;bottom:0;z-index:140;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(26,12,8,.94);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid rgba(232,168,76,.25)}
   .mdock-menu{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:62px;padding:0 10px;border-radius:14px;border:1px solid rgba(243,237,226,.22);background:rgba(243,237,226,.06);color:#F3EDE2;font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
   .mdock-wa{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;border-radius:14px;background:#138A45;color:#fff;font-size:.98rem;font-weight:800;letter-spacing:.01em;box-shadow:0 0 22px rgba(19,138,69,.35)}
-  .msheet:not([hidden]){display:block;position:fixed;inset:0;z-index:210}
-  .msheet-backdrop{position:absolute;inset:0;background:rgba(11,6,7,.66);opacity:0;transition:opacity .3s ease}
-  .msheet-panel{position:absolute;left:0;right:0;bottom:0;max-height:88svh;overflow-y:auto;overscroll-behavior:contain;padding:8px 18px calc(22px + env(safe-area-inset-bottom));background:#23090B;border-top:1px solid rgba(232,168,76,.3);border-radius:22px 22px 0 0;transform:translateY(100%);transition:transform .38s cubic-bezier(.2,.8,.2,1);color:#F3EDE2;box-shadow:0 -18px 50px rgba(0,0,0,.5)}
-  .msheet.open .msheet-backdrop{opacity:1}
-  .msheet.open .msheet-panel{transform:translateY(0)}
-  .msheet.drag .msheet-panel{transition:none}
-  .msheet-grab{width:44px;height:4px;border-radius:4px;background:rgba(243,237,226,.3);margin:6px auto 10px}
-  .msheet-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
-  .msheet-title{font-family:var(--display,Georgia,serif);font-size:1.5rem}
-  .msheet-close{width:40px;height:40px;border-radius:50%;border:1px solid rgba(243,237,226,.25);background:transparent;color:#F3EDE2;display:flex;align-items:center;justify-content:center;cursor:pointer}
-  .msheet-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-  .msheet-tile{display:flex;align-items:center;gap:12px;padding:15px 14px;border-radius:14px;border:1px solid rgba(243,237,226,.14);background:rgba(243,237,226,.05);color:#F3EDE2;font-size:.95rem;font-weight:700;line-height:1.2;opacity:0;transform:translateY(10px);transition:opacity .35s ease,transform .35s ease,background .2s ease}
-  .msheet-tile svg{flex:none;color:#F2C879}
-  .msheet.open .msheet-tile{opacity:1;transform:none}
-  .msheet.open .msheet-tile:nth-child(2){transition-delay:.04s}.msheet.open .msheet-tile:nth-child(3){transition-delay:.08s}.msheet.open .msheet-tile:nth-child(4){transition-delay:.12s}.msheet.open .msheet-tile:nth-child(5){transition-delay:.16s}.msheet.open .msheet-tile:nth-child(6){transition-delay:.2s}.msheet.open .msheet-tile:nth-child(7){transition-delay:.24s}.msheet.open .msheet-tile:nth-child(8){transition-delay:.28s}
-  .msheet-tile:active{background:rgba(242,200,121,.16)}
-  .msheet-tile[aria-current]{border-color:rgba(242,200,121,.7);background:rgba(242,200,121,.14)}
-  .msheet-natal{background:linear-gradient(135deg,#F2C879,#E8A84C);color:#0B0607;border-color:transparent}
-  .msheet-natal svg{color:#0B0607}
-  .msheet-wa{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:14px;min-height:52px;border-radius:14px;background:#138A45;color:#fff;font-size:1rem;font-weight:800}
-  .msheet .lang-switch{display:flex;justify-content:center;width:max-content;margin:16px auto 0}
-  html.msheet-lock,html.msheet-lock body{overflow:hidden}
-  html.msheet-lock #cc{visibility:hidden}
 }
-@media (max-width:900px) and (prefers-reduced-motion:reduce){.msheet-panel,.msheet-backdrop,.msheet-tile{transition:none}}
 </style>
