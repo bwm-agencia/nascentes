@@ -1,24 +1,13 @@
 ---
 import { whatsappUrl } from '../config/site';
+import { navLinks, NATAL_FIM } from '../config/nav';
 
 interface Props {
   active?: string;
   logoHref?: string;
 }
 const { active = '', logoHref = '/' } = Astro.props;
-const NATAL_FIM = '2026-12-27T23:59:59-03:00';
-const mostrarNatal = Date.now() <= new Date(NATAL_FIM).getTime();
-
-const links = [
-  { href: '/pacotes', label: 'Pacotes' },
-  ...(mostrarNatal ? [{ href: '/pacotes/natal-2026', label: 'Natal', natal: true }] : []),
-  { href: '/suites', label: 'Suítes' },
-  { href: '/experiencia', label: 'A experiência' },
-  { href: '/cafe-da-manha', label: 'Café da manhã' },
-  { href: '/lua-de-mel', label: 'Lua de mel' },
-  { href: '/blog', label: 'Guia de Brotas' },
-  { href: '/localizacao', label: 'Localização' },
-];
+const links = navLinks();
 ---
 <header class="topbar">
   <a href={logoHref}><img class="logo-vertical" src="/logo/logo-vertical-sm.webp" alt="Pousada das Nascentes"><img class="logo-horizontal" src="/logo/logo-horizontal-sm.webp" alt="Pousada das Nascentes"></a>

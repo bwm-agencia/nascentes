@@ -23,5 +23,5 @@ document.querySelectorAll('.lp-filter button').forEach(b=>b.addEventListener('cl
 }));
 const sticky=document.getElementById('lp-sticky');
 const hero=document.querySelector('.lp-hero'), fin=document.querySelector('.final-cta');
-const upd=()=>{ const past=hero.getBoundingClientRect().bottom<0; const atEnd=fin.getBoundingClientRect().top<window.innerHeight; sticky.classList.toggle('show', past && !atEnd); };
+const upd=()=>{ if(!sticky||!hero||!fin) return; const past=hero.getBoundingClientRect().bottom<0; const atEnd=fin.getBoundingClientRect().top<window.innerHeight; sticky.classList.toggle('show', past && !atEnd); };
 window.addEventListener('scroll',upd,{passive:true}); upd();

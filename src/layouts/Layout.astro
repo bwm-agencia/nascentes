@@ -3,14 +3,16 @@ import playfairNormal from '@fontsource-variable/playfair-display/files/playfair
 import playfairItalic from '@fontsource-variable/playfair-display/files/playfair-display-latin-wght-italic.woff2?url';
 import manropeNormal from '@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2?url';
 import { existsSync } from 'node:fs';
+import MobileUI from '../components/MobileUI.astro';
 import { siteUrl, siteName, business, defaultDescription, descriptions, tracking } from '../config/site';
 
 interface Props {
   title: string;
   headExtra?: string;
   script?: string;
+  dock?: boolean;
 }
-const { title, headExtra = '', script } = Astro.props;
+const { title, headExtra = '', script, dock = true } = Astro.props;
 // versão do build: muda a cada publicação e força o navegador a baixar o JS novo
 const buildVersion = Date.now().toString(36);
 
@@ -145,8 +147,10 @@ try{var c=JSON.parse(localStorage.getItem('nascentes_consent_v1')||'null');if(c)
 </head>
 <body>
 <slot />
+{dock && <MobileUI />}
 <script is:inline src="/js/consent.js" defer data-gtm={tracking.gtmId} data-pixel={tracking.metaPixelId}></script>
 <script is:inline src="/js/track.js" defer></script>
+{dock && <script is:inline src={`/js/mobile-ui.js?v=${buildVersion}`} defer></script>}
 {script && <script is:inline src={`${script}?v=${buildVersion}`} defer></script>}
 </body>
 </html>
