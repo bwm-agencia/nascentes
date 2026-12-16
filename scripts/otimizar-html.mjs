@@ -29,7 +29,7 @@ function* walk(d) {
     else if (n.name.endsWith('.html')) yield p;
   }
 }
-let paginas = 0, imgs = 0, preloads = 0;
+let paginas = 0, imgs = 0, preloads = 0, lazies = 0;
 for (const f of walk(dist)) {
   let h = readFileSync(f, 'utf8');
   const orig = h;
@@ -44,6 +44,14 @@ for (const f of walk(dist)) {
     h = h.split(t).join(t.replace(/<img\b/, `<img width="${d.w}" height="${d.h}"`));
     imgs++;
   }
+  // 1b) fotos além das 4 primeiras (logos + primeira foto) carregam só quando se aproximam da tela
+  let pos = 0;
+  h = h.replace(/<img\b[^>]*>/g, (t) => {
+    pos++;
+    if (pos <= 4 || /\sloading=|fetchpriority=/.test(t)) return t;
+    lazies++;
+    return t.replace(/<img\b/, '<img loading="lazy" decoding="async"');
+  });
   // 2) preload da foto de topo
   if (!/rel="preload"[^>]*as="image"/.test(h)) {
     const m = h.match(/class="(?:hero-photo|subhero-photo|photo)"[^>]*background-image:\s*url\(['"]?([^'")]+)['"]?\)/);
@@ -54,4 +62,4 @@ for (const f of walk(dist)) {
   }
   if (h !== orig) { writeFileSync(f, h); paginas++; }
 }
-console.log(`[otimizar-html] ${paginas} página(s) ajustada(s): ${imgs} imagem(ns) com dimensões, ${preloads} preload(s) da foto de topo`);
+console.log(`[otimizar-html] ${paginas} página(s) ajustada(s): ${imgs} imagem(ns) com dimensões, ${preloads} preload(s) da foto de topo, ${lazies} foto(s) em carga preguiçosa`);

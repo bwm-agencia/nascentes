@@ -2,7 +2,7 @@
 import { wa } from '../lib/content';
 const { titulo, texto, itens, pacote } = Astro.props as { titulo: string; texto?: string; itens: readonly string[]; pacote: string };
 const catalogo: Record<string, { img: string; alt: string; nome: string; desc: string; pedido: string }> = {
-  ambientacao: { img: '/fotos-hero/ritual-01-suite-pronta.webp', alt: 'Suíte decorada com pétalas e velas', nome: 'Ambientação romântica', desc: 'Pétalas, velas, balões e flores para transformar a suíte em um cenário à altura do momento.', pedido: 'da ambientação romântica' },
+  ambientacao: { img: '/fotos-hero/ritual-01-suite-pronta-800.webp', alt: 'Suíte decorada com pétalas e velas', nome: 'Ambientação romântica', desc: 'Pétalas, velas, balões e flores para transformar a suíte em um cenário à altura do momento.', pedido: 'da ambientação romântica' },
   fondue: { img: '/fotos-hero/ritual-03-fondue.webp', alt: 'Fondue servido na suíte', nome: 'Fondue na suíte', desc: 'Queijo ou chocolate, preparado pela pousada e servido no quarto.', pedido: 'do fondue na suíte' },
   massagem: { img: '/fotos-experiencia/massagem/foto-01.webp', alt: 'Sala de massagem da pousada', nome: 'Massagem com pedras quentes', desc: 'Para um ou para os dois, na sala de massagem da pousada.', pedido: 'da massagem com pedras quentes' },
 };

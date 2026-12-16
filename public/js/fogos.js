@@ -3,10 +3,10 @@
   if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var cores=['#ffd36e','#fff3d6','#ff8a7a','#9fd0ff','#ffb347','#f2c879'];
   document.querySelectorAll('canvas.fx-fogos').forEach(function(cv){
-    var ctx=cv.getContext('2d'), W=0,H=0,dpr=Math.min(window.devicePixelRatio||1,2), ps=[], next=0, raf=0, on=false, last=0;
+    var ctx=cv.getContext('2d'), W=0,H=0,dpr=(window.innerWidth<900?1:Math.min(window.devicePixelRatio||1,2)), ps=[], next=0, raf=0, on=false, last=0;
     function size(){ var r=cv.getBoundingClientRect(); W=r.width; H=r.height; cv.width=Math.max(1,W*dpr); cv.height=Math.max(1,H*dpr); ctx.setTransform(dpr,0,0,dpr,0,0); }
     function burst(){
-      var x=W*(.12+Math.random()*.76), y=H*(.14+Math.random()*.42), n=Math.round(30+Math.random()*26), c=cores[(Math.random()*cores.length)|0], c2=cores[(Math.random()*cores.length)|0], sp=Math.min(W,H)*(.0042+Math.random()*.0026);
+      var x=W*(.12+Math.random()*.76), y=H*(.14+Math.random()*.42), n=Math.round((30+Math.random()*26)*(window.innerWidth<900?.6:1)), c=cores[(Math.random()*cores.length)|0], c2=cores[(Math.random()*cores.length)|0], sp=Math.min(W,H)*(.0042+Math.random()*.0026);
       for(var i=0;i<n;i++){ var a=Math.PI*2*i/n+Math.random()*.15, v=sp*(.55+Math.random()*.6); ps.push({x:x,y:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,d:.011+Math.random()*.008,c:i%3?c:c2,s:2+Math.random()*1.8}); }
     }
     function frame(t){
