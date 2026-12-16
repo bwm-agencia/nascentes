@@ -1,0 +1,36 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Menu from '../components/Menu.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/blog.css';
+import '../styles/legal.css';
+import { controller } from '../config/site';
+---
+<Layout title="Termos de Uso — Pousada das Nascentes" headExtra={'<meta name="description" content="Condições de uso do site da Pousada das Nascentes: informações, valores, reservas pelo WhatsApp e propriedade do conteúdo.">'} script="/js/blog.js">
+<Menu logoHref="/" />
+<main class="legal">
+  <h1>Termos de Uso</h1>
+  <p class="upd">Última atualização: {controller.atualizadoEm}</p>
+
+  <p>Ao navegar neste site você concorda com as condições abaixo. Para saber como tratamos seus dados, veja a <a href="/politica-de-privacidade">Política de Privacidade</a> e a <a href="/politica-de-cookies">Política de Cookies</a>.</p>
+
+  <h2>Sobre o site</h2>
+  <p>Este site apresenta a Pousada das Nascentes, em Brotas-SP: suítes, pacotes, café da manhã e localização. Quer saber mais sobre nós? Veja <a href="/experiencia">Sobre a pousada</a>. Dúvidas? Fale conosco em <a href="/localizacao#contato">Contato</a>.</p>
+
+  <h2>Informações, valores e disponibilidade</h2>
+  <p>Fotos, descrições, valores e condições dos pacotes podem mudar sem aviso e valem apenas para as datas indicadas em cada página. A disponibilidade e o valor final são confirmados no atendimento, antes da reserva.</p>
+
+  <h2>Reservas</h2>
+  <p>As reservas são feitas pelo WhatsApp ou pelo telefone da pousada. Uma reserva só é considerada confirmada após a confirmação da equipe da pousada, e as regras de pagamento, alteração e cancelamento são informadas nesse atendimento.</p>
+
+  <h2>Conteúdo</h2>
+  <p>Textos, fotos, logotipos e demais materiais do site pertencem à Pousada das Nascentes ou a seus autores e não podem ser copiados ou reutilizados sem autorização.</p>
+
+  <h2>Links externos</h2>
+  <p>O site pode apontar para páginas de terceiros (redes sociais, avaliações, mapas). Não controlamos esses sites nem respondemos pelo seu conteúdo.</p>
+
+  <h2>Alterações</h2>
+  <p>Podemos atualizar estes termos a qualquer momento; a data da última atualização aparece no topo desta página.</p>
+</main>
+<Footer />
+</Layout>
