@@ -87,3 +87,10 @@
     y0 = null; dy = 0;
   });
 })();
+
+// Desempenho: pausa animações infinitas (zoom do hero, brilhos, pulso do mapa) quando estão fora da tela.
+(function(){
+  if(!('IntersectionObserver' in window)) return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.style.animationPlayState=e.isIntersecting?'running':'paused';});},{rootMargin:'80px'});
+  document.querySelectorAll('.hero-photo,.glow-orb,.loc-pin,.scroll-hint .line,.subhero-photo').forEach(function(el){io.observe(el);});
+})();

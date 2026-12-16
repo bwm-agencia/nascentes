@@ -58,6 +58,9 @@ const icons: Record<string, string> = {
 </div>
 
 <style is:global>
+/* desempenho: camadas próprias para o que anima, e sem zoom/brilho contínuos no celular */
+.hero-photo,.glow-orb{will-change:transform}
+@media (max-width:900px){.hero-photo,.glow-orb{animation:none}}
 .wa-float,.mdock,.msheet{font-family:var(--sans,'Manrope',system-ui,sans-serif)}
 /* ---- botão flutuante (desktop) ---- */
 .wa-float{position:fixed;right:24px;bottom:24px;z-index:140;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#138A45;color:#fff;box-shadow:0 8px 26px rgba(0,0,0,.4),0 0 0 1px rgba(255,255,255,.12) inset;transition:transform .25s ease,box-shadow .25s ease}
