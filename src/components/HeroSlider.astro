@@ -3,14 +3,14 @@
 import NatalFaixa from './NatalFaixa.astro';
 ---
 <!--
-  SLIDER DE TOPO (verão) — como editar:
+  SLIDER DE TOPO (verão, 3 slides) — como editar:
   Cada slide é um bloco <article class="hs-slide">. Troque a foto (as duas versões: a grande e a -960 para celular),
   o texto e o link. Para tirar um slide, apague o bloco inteiro e o botão correspondente em .hs-dots.
   Só o primeiro slide usa <h1> (SEO); os demais usam <h2> com a mesma aparência.
 -->
 <section class="hero hero-slider" id="top" aria-roledescription="carrossel" aria-label="Verão no Circuito das Cachoeiras">
   <div class="hs-track">
-    <article class="hs-slide is-active" aria-roledescription="slide" aria-label="1 de 4">
+    <article class="hs-slide is-active" aria-roledescription="slide" aria-label="1 de 3">
       <img class="hs-photo" src="/fotos-hero/verao/01-parque-piscina.webp" srcset="/fotos-hero/verao/01-parque-piscina-960.webp 960w, /fotos-hero/verao/01-parque-piscina.webp 1200w" sizes="100vw" alt="Piscina com vista para o vale em um dia de sol de verão em Brotas" fetchpriority="high" decoding="async">
       <div class="hero-copy">
         <p class="eyebrow hs-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>Verão em Brotas</p>
@@ -22,7 +22,7 @@ import NatalFaixa from './NatalFaixa.astro';
         </div>
       </div>
     </article>
-    <article class="hs-slide" aria-roledescription="slide" aria-label="2 de 4" aria-hidden="true">
+    <article class="hs-slide" aria-roledescription="slide" aria-label="2 de 3" aria-hidden="true">
       <img class="hs-photo" data-src="/fotos-hero/verao/02-cachoeira-trilha.webp" data-srcset="/fotos-hero/verao/02-cachoeira-trilha-960.webp 960w, /fotos-hero/verao/02-cachoeira-trilha.webp 1920w" sizes="100vw" loading="eager" style="object-position:68% center" alt="Casal na trilha a caminho de uma cachoeira em Brotas" decoding="async">
       <div class="hero-copy">
         <p class="eyebrow hs-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>Verão em Brotas</p>
@@ -34,7 +34,7 @@ import NatalFaixa from './NatalFaixa.astro';
         </div>
       </div>
     </article>
-    <article class="hs-slide" aria-roledescription="slide" aria-label="3 de 4" aria-hidden="true">
+    <article class="hs-slide" aria-roledescription="slide" aria-label="3 de 3" aria-hidden="true">
       <img class="hs-photo" data-src="/fotos-hero/verao/03-piscina-pousada.webp" data-srcset="/fotos-hero/verao/03-piscina-pousada-960.webp 960w, /fotos-hero/verao/03-piscina-pousada.webp 1920w" sizes="100vw" loading="eager" alt="Piscina e jardim da Pousada das Nascentes em um dia de sol" decoding="async">
       <div class="hero-copy">
         <p class="eyebrow">Nossa estrutura de verão</p>
@@ -43,18 +43,6 @@ import NatalFaixa from './NatalFaixa.astro';
         <div class="hero-actions">
           <a class="cta-glow" href="https://api.whatsapp.com/send?phone=5514991797722&text=Olá! Gostaria de consultar valores e disponibilidade para o verão." target="_blank" rel="noopener" tabindex="-1">Reservar o verão</a>
           <a class="link-glow" href="/experiencia" tabindex="-1">Conhecer a estrutura <span class="arrow">→</span></a>
-        </div>
-      </div>
-    </article>
-    <article class="hs-slide" aria-roledescription="slide" aria-label="4 de 4" aria-hidden="true">
-      <img class="hs-photo" data-src="/fotos-hero/verao/04-rio-entardecer.webp" data-srcset="/fotos-hero/verao/04-rio-entardecer-960.webp 960w, /fotos-hero/verao/04-rio-entardecer.webp 1600w" sizes="100vw" loading="eager" alt="Rio em Brotas ao entardecer" decoding="async">
-      <div class="hero-copy">
-        <p class="eyebrow">Fim de tarde em Brotas</p>
-        <h2 class="hs-title">O rio <em class="glow">ao entardecer</em>,<br>a noite <em class="rose">na serra</em></h2>
-        <p>No centro de Brotas, o rio desce em quedas seguidas no meio da mata. Depois, de volta ao silêncio do Patrimônio, onde a noite desacelera.</p>
-        <div class="hero-actions">
-          <a class="cta-glow" href="https://api.whatsapp.com/send?phone=5514991797722&text=Olá! Gostaria de consultar valores e disponibilidade para o verão." target="_blank" rel="noopener" tabindex="-1">Reservar o verão</a>
-          <a class="link-glow" href="/pacotes" tabindex="-1">Ver pacotes <span class="arrow">→</span></a>
         </div>
       </div>
     </article>
@@ -68,7 +56,6 @@ import NatalFaixa from './NatalFaixa.astro';
       <button type="button" class="hs-dot is-active" aria-label="Slide 1: Os parques" aria-current="true"><span class="hs-dot-label">Os parques</span><span class="hs-bar"><i></i></span></button>
       <button type="button" class="hs-dot" aria-label="Slide 2: Cachoeiras"><span class="hs-dot-label">Cachoeiras</span><span class="hs-bar"><i></i></span></button>
       <button type="button" class="hs-dot" aria-label="Slide 3: A pousada"><span class="hs-dot-label">A pousada</span><span class="hs-bar"><i></i></span></button>
-      <button type="button" class="hs-dot" aria-label="Slide 4: Entardecer"><span class="hs-dot-label">Entardecer</span><span class="hs-bar"><i></i></span></button>
     </div>
     <div class="hs-arrows">
       <button type="button" class="hs-prev" aria-label="Slide anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>

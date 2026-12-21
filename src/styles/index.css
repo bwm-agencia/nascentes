@@ -858,14 +858,14 @@ section{ position:relative; }
 /* ===== Slider de topo (verão) ===== */
 .hero-slider{ flex-direction:column; align-items:stretch; justify-content:flex-end; isolation:isolate; padding-bottom:100px; }
 .hero-slider::after{ z-index:1; pointer-events:none;
-  background: linear-gradient(180deg, rgba(11,6,7,.35) 0%, rgba(11,6,7,.05) 22%, rgba(35,9,11,.25) 50%, rgba(11,6,7,.9) 100%),
-              linear-gradient(90deg, rgba(11,6,7,.55) 0%, rgba(11,6,7,0) 60%); }
+  background: linear-gradient(180deg, rgba(11,6,7,.28) 0%, rgba(11,6,7,0) 20%, rgba(11,6,7,0) 58%, rgba(11,6,7,.72) 100%),
+              linear-gradient(90deg, rgba(11,6,7,.46) 0%, rgba(11,6,7,.16) 40%, rgba(11,6,7,0) 62%), linear-gradient(270deg, rgba(11,6,7,.28) 0%, rgba(11,6,7,0) 22%); }
 .hero-slider .glow-orb{ z-index:1; }
 .hs-track{ display:grid; flex:1; align-items:end; }
 .hs-slide{ grid-area:1/1; opacity:0; visibility:hidden; transition: opacity 1.2s var(--ease), visibility 0s linear 1.2s; }
 .hs-slide.is-active{ opacity:1; visibility:visible; transition: opacity 1.2s var(--ease), visibility 0s; }
 .hs-photo{ position:absolute; inset:0; width:100%; height:100%; max-width:none; object-fit:cover; object-position:center;
-  z-index:0; filter: brightness(.86) contrast(1.04) saturate(1.06); transform:scale(1.02); }
+  z-index:0; filter: brightness(.98) contrast(1.03) saturate(1.08); transform:scale(1.02); }
 .hs-slide.is-active .hs-photo{ animation: hsZoom calc(var(--hs-dur, 7000ms) + 1800ms) linear both; }
 @keyframes hsZoom{ from{ transform:scale(1.02); } to{ transform:scale(1.1); } }
 .hero-slider .hero-copy{ z-index:2; padding:128px var(--pad) 0; }
@@ -873,7 +873,8 @@ section{ position:relative; }
 .hero-slider .hero-copy .hs-title{ line-height:1.02; font-weight:500; max-width:15ch; margin:20px 0 28px; }
 .hero-slider .hero-copy .hs-title em.glow{ font-style:italic; color: var(--amber-soft); }
 .hero-slider .hero-copy .hs-title em.rose{ font-style:italic; color: var(--ember); }
-.hero-slider .hero-copy p:not(.eyebrow){ text-shadow: 0 1px 18px rgba(11,6,7,.55); }
+.hero-slider .hero-copy p:not(.eyebrow){ color:rgba(243,237,226,.92); text-shadow: 0 1px 3px rgba(11,6,7,.6), 0 2px 22px rgba(11,6,7,.7); }
+.hero-slider .hero-copy h1, .hero-slider .hero-copy .hs-title{ text-shadow: 0 2px 6px rgba(11,6,7,.35), 0 4px 34px rgba(11,6,7,.55); }
 /* texto entra em cascata a cada troca */
 .hs-slide .hero-copy > *{ opacity:0; transform:translateY(24px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
 .hs-slide.is-active .hero-copy > *{ opacity:1; transform:none; }
@@ -895,7 +896,7 @@ section{ position:relative; }
 @media (min-width:901px) and (max-width:1180px){ .hs-dots{ width:150px; } }
 .hs-dot{ flex:1; min-width:0; display:flex; flex-direction:column; align-items:flex-start; gap:10px; padding:8px 0; text-align:left; }
 .hs-dot-label{ font-size:.68rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:rgba(243,237,226,.55);
-  white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:100%; transition:color .3s; }
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:100%; transition:color .3s; text-shadow:0 1px 8px rgba(11,6,7,.8); color:rgba(243,237,226,.72); }
 .hs-dot:hover .hs-dot-label, .hs-dot.is-active .hs-dot-label{ color:var(--mist); }
 .hs-bar{ display:block; width:100%; height:2px; background:rgba(243,237,226,.25); overflow:hidden; border-radius:2px; }
 .hs-bar i{ display:block; height:100%; width:100%; background:var(--amber); transform:scaleX(0); transform-origin:left; }
@@ -932,8 +933,8 @@ section{ position:relative; }
   .hs-slide.is-active .hs-photo{ animation:none; }
 }
 /* selo "Verão em Brotas" no 1º slide */
-.hero-slider .hero-copy .hs-pill{ display:inline-flex; align-items:center; gap:10px; max-width:none; margin-bottom:0;
-  padding:9px 18px 9px 13px; border:1.5px solid var(--amber); border-radius:999px; color:var(--amber-soft);
+.hero-slider .hero-copy .hs-pill{ display:inline-flex; align-items:center; gap:9px; max-width:none; margin-bottom:0; font-size:.66rem;
+  padding:7px 16px 7px 12px; border:1.5px solid var(--amber); border-radius:999px; color:var(--amber-soft);
   background:rgba(11,6,7,.45); backdrop-filter:blur(6px); box-shadow:0 0 24px rgba(232,168,76,.28); letter-spacing:.18em; text-shadow:none; }
-.hs-pill svg{ width:18px; height:18px; flex-shrink:0; fill:none; stroke:var(--amber); stroke-width:1.8; stroke-linecap:round; }
+.hs-pill svg{ width:15px; height:15px; flex-shrink:0; fill:none; stroke:var(--amber); stroke-width:1.8; stroke-linecap:round; }
 .hs-pill svg circle{ fill:rgba(232,168,76,.25); }
