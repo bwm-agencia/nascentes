@@ -1,5 +1,7 @@
 ---
 import { listPacotes } from '../lib/content';
+// rotulo (opcional): texto pequeno acima da faixa, ex.: "Próximo feriado"
+const { rotulo } = Astro.props as { rotulo?: string };
 // Faixa de destaque do Natal no topo da página inicial. Some sozinha depois de 27/12.
 const FIM = '2026-12-27T23:59:59-03:00';
 const natal = (await listPacotes()).find((x) => x.entry.temaNatal && !x.entry.esgotado);
@@ -7,13 +9,17 @@ const ativo = !!natal && Date.now() <= new Date(FIM).getTime();
 const preco = natal && /^[\d.,]+$/.test(natal.entry.precoValor.trim()) ? `R$ ${natal.entry.precoValor}` : natal?.entry.precoValor;
 ---
 {ativo && natal && (
-  <a class="natal-faixa" id="natal-faixa" href={`/pacotes/${natal.slug}`} data-fim={FIM}>
-    <span class="nf-tag">Natal em Brotas</span>
-    <span class="nf-txt">23 a 27/12 · happy hour com chopp na noite de 24/12 · a partir de <b>{preco}</b></span>
-    <span class="nf-go">Ver pacote <i>→</i></span>
-  </a>
+  <div class="natal-bloco" id="natal-faixa" data-fim={FIM}>
+    {rotulo && <p class="natal-rotulo">{rotulo}</p>}
+    <a class="natal-faixa" href={`/pacotes/${natal.slug}`}>
+      <span class="nf-tag">Natal em Brotas</span>
+      <span class="nf-txt">23 a 27/12 · happy hour com chopp na noite de 24/12 · a partir de <b>{preco}</b></span>
+      <span class="nf-go">Ver pacote <i>→</i></span>
+    </a>
+  </div>
 )}
 <style is:global>
+.natal-rotulo{ font-size:.7rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:#F2C879; margin-bottom:14px; }
 .natal-faixa{ display:inline-flex; align-items:center; gap:14px; flex-wrap:wrap; margin-top:30px; padding:12px 12px 12px 20px;
   border:1px solid rgba(242,200,121,.7); border-radius:999px; background:rgba(11,6,7,.55); backdrop-filter:blur(8px);
   box-shadow:0 0 0 1px rgba(232,168,76,.15), 0 14px 40px -16px rgba(232,168,76,.55); color:#F3EDE2; max-width:100%;

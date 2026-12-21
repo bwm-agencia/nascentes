@@ -1,5 +1,6 @@
 ---
 import NatalDeco from '../components/NatalDeco.astro';
+import NatalFaixa from '../components/NatalFaixa.astro';
 import HeroSlider from '../components/HeroSlider.astro';
 import HeroFoto from '../components/HeroFoto.astro';
 import { heroHome } from '../config/site';
@@ -20,7 +21,8 @@ const pacotesHome = (marcados.length ? marcados : todos).slice(0, 3);
 
 <section class="availability-wrap">
   <div class="availability-card reveal in">
-    <p class="avail-title">Verifique disponibilidade</p>
+    <NatalFaixa rotulo="Próximo feriado" />
+    <p class="avail-title">Verifique disponibilidade fora de pacotes</p>
     <div class="avail-row">
       <div class="avail-fields">
         <button type="button" class="avail-field" id="checkin-field" data-target="in" aria-haspopup="dialog" aria-expanded="false">

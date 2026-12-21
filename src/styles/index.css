@@ -883,8 +883,7 @@ section{ position:relative; }
 .hs-slide.is-active .hero-copy > :nth-child(3){ transition-delay:.52s; }
 .hs-slide.is-active .hero-copy > :nth-child(4){ transition-delay:.66s; }
 
-.hs-fixed, .hs-controls{ position:relative; z-index:3; max-width:var(--max); width:100%; margin:0 auto; padding:0 var(--pad); }
-.hs-fixed .natal-faixa{ margin-top:8px; }
+.hs-controls{ position:relative; z-index:3; max-width:var(--max); width:100%; margin:0 auto; padding:0 var(--pad); }
 .hs-controls{ display:flex; align-items:center; justify-content:space-between; gap:24px; }
 .hs-dots{ display:flex; gap:14px; flex:1; }
 @media (min-width:1240px){
@@ -939,7 +938,6 @@ section{ position:relative; }
   .hs-controls{ gap:14px; margin-top:18px; }
   .hs-arrows button{ width:40px; height:40px; }
   .hs-arrows .hs-pause{ display:none; }
-  .hs-fixed .natal-faixa{ margin-bottom:10px; }
 }
 @media (prefers-reduced-motion: reduce){
   .hs-slide.is-active .hs-photo{ animation:none; }
@@ -950,3 +948,7 @@ section{ position:relative; }
   background:rgba(11,6,7,.45); backdrop-filter:blur(6px); box-shadow:0 0 24px rgba(232,168,76,.28); letter-spacing:.18em; text-shadow:none; }
 .hs-pill svg{ width:15px; height:15px; flex-shrink:0; fill:none; stroke:var(--amber); stroke-width:1.8; stroke-linecap:round; }
 .hs-pill svg circle{ fill:rgba(232,168,76,.25); }
+
+/* faixa do próximo feriado dentro do box de disponibilidade */
+.availability-card .natal-bloco{ margin-bottom:28px; padding-bottom:28px; border-bottom:1px solid rgba(232,168,76,.18); }
+.availability-card .natal-faixa{ margin-top:0; text-align:left; }
