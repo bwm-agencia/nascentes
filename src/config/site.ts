@@ -3,6 +3,11 @@ export const whatsapp = '5514991797722';
 export const whatsappText = 'Olá! Gostaria de consultar valores e disponibilidade.';
 export const whatsappUrl = `https://api.whatsapp.com/send?phone=${whatsapp}&text=${whatsappText}`;
 
+// ---------- Topo da página inicial ----------
+// 'slider' = slides de verão com fotos e textos (src/components/HeroSlider.astro)
+// 'foto'   = modelo anterior, uma foto fixa (src/components/HeroFoto.astro), guardado como reserva
+export const heroHome: 'slider' | 'foto' = 'slider';
+
 // ---------- Identidade e SEO ----------
 // Domínio final de produção. Em teste/preview pode-se sobrescrever com PUBLIC_SITE_URL.
 export const siteUrl = (import.meta.env?.PUBLIC_SITE_URL ?? 'https://www.pousadadasnascentes.com.br').replace(/\/$/, '');

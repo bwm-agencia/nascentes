@@ -1,6 +1,8 @@
 ---
 import NatalDeco from '../components/NatalDeco.astro';
-import NatalFaixa from '../components/NatalFaixa.astro';
+import HeroSlider from '../components/HeroSlider.astro';
+import HeroFoto from '../components/HeroFoto.astro';
+import { heroHome } from '../config/site';
 import ReveillonDeco from '../components/ReveillonDeco.astro';
 import Layout from '../layouts/Layout.astro';
 import Menu from '../components/Menu.astro';
@@ -14,21 +16,7 @@ const pacotesHome = (marcados.length ? marcados : todos).slice(0, 3);
 <Layout title={"Pousada das Nascentes — À beira do rio, depois do anoitecer"} script="/js/index.js">
 <Menu logoHref="#top" />
 
-<section class="hero" id="top">
-  <div class="hero-photo" style="background-image:url('/fotos-hero/foto-05.webp');"></div>
-  <div class="glow-orb"></div>
-  <div class="hero-copy">
-    <p class="eyebrow reveal in">Brotas · à beira do rio</p>
-    <h1 class="reveal in">Onde a <em class="glow">água nasce</em><br>e a noite <em class="rose">desacelera</em></h1>
-    <p class="reveal in">Dezoito suítes com hidromassagem ou ofurô cromoterápico, cercadas pelas cachoeiras de Brotas. Chegamos de dia — mas é depois do anoitecer que a Nascentes se revela.</p>
-    <div class="hero-actions reveal in">
-      <a class="cta-glow" href="https://api.whatsapp.com/send?phone=5514991797722&text=Olá! Gostaria de consultar valores e disponibilidade." target="_blank" rel="noopener">Reservar a nossa noite</a>
-      <a class="link-glow" href="/suites">Ver suítes <span class="arrow">→</span></a>
-    </div>
-    <NatalFaixa />
-  </div>
-  <div class="scroll-hint"><span>Role</span><span class="line"></span></div>
-</section>
+{heroHome === 'foto' ? <HeroFoto /> : <HeroSlider />}
 
 <section class="availability-wrap">
   <div class="availability-card reveal in">

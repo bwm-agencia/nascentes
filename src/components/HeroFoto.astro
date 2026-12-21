@@ -1,0 +1,19 @@
+---
+// Topo da home: modelo anterior, com uma foto fixa (guardado como reserva). Para usar, veja heroHome em src/config/site.ts.
+import NatalFaixa from './NatalFaixa.astro';
+---
+<section class="hero" id="top">
+  <div class="hero-photo" style="background-image:url('/fotos-hero/foto-05.webp');"></div>
+  <div class="glow-orb"></div>
+  <div class="hero-copy">
+    <p class="eyebrow reveal in">Brotas · à beira do rio</p>
+    <h1 class="reveal in">Onde a <em class="glow">água nasce</em><br>e a noite <em class="rose">desacelera</em></h1>
+    <p class="reveal in">Dezoito suítes com hidromassagem ou ofurô cromoterápico, cercadas pelas cachoeiras de Brotas. Chegamos de dia — mas é depois do anoitecer que a Nascentes se revela.</p>
+    <div class="hero-actions reveal in">
+      <a class="cta-glow" href="https://api.whatsapp.com/send?phone=5514991797722&text=Olá! Gostaria de consultar valores e disponibilidade." target="_blank" rel="noopener">Reservar a nossa noite</a>
+      <a class="link-glow" href="/suites">Ver suítes <span class="arrow">→</span></a>
+    </div>
+    <NatalFaixa />
+  </div>
+  <div class="scroll-hint"><span>Role</span><span class="line"></span></div>
+</section>

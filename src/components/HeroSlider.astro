@@ -1,0 +1,159 @@
+---
+// Topo da home: slider de verão (3 ou 4 fotos com textos). Para voltar à foto fixa, veja heroHome em src/config/site.ts.
+import NatalFaixa from './NatalFaixa.astro';
+---
+<!--
+  SLIDER DE TOPO (verão) — como editar:
+  Cada slide é um bloco <article class="hs-slide">. Troque a foto (as duas versões: a grande e a -960 para celular),
+  o texto e o link. Para tirar um slide, apague o bloco inteiro e o botão correspondente em .hs-dots.
+  Só o primeiro slide usa <h1> (SEO); os demais usam <h2> com a mesma aparência.
+-->
+<section class="hero hero-slider" id="top" aria-roledescription="carrossel" aria-label="Verão no Circuito das Cachoeiras">
+  <div class="hs-track">
+    <article class="hs-slide is-active" aria-roledescription="slide" aria-label="1 de 4">
+      <img class="hs-photo" src="/fotos-hero/verao/01-pousada-piscina.webp" srcset="/fotos-hero/verao/01-pousada-piscina-960.webp 960w, /fotos-hero/verao/01-pousada-piscina.webp 1920w" sizes="100vw" alt="Piscina da Pousada das Nascentes em um dia de sol" fetchpriority="high" decoding="async">
+      <div class="hero-copy">
+        <p class="eyebrow">Verão em Brotas</p>
+        <h1>No coração do<br><em class="glow">Circuito das Cachoeiras</em></h1>
+        <p>Dezoito suítes temáticas com hidromassagem ou ofurô, piscina para os dias quentes e as quedas d'água mais procuradas de Brotas ao redor da pousada.</p>
+        <div class="hero-actions">
+          <a class="cta-glow" href="https://api.whatsapp.com/send?phone=5514991797722&text=Olá! Gostaria de consultar valores e disponibilidade para o verão." target="_blank" rel="noopener">Reservar o verão</a>
+          <a class="link-glow" href="/suites">Ver suítes <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </article>
+    <article class="hs-slide" aria-roledescription="slide" aria-label="2 de 4" aria-hidden="true">
+      <img class="hs-photo" data-src="/fotos-hero/verao/02-cachoeira-3-quedas.webp" data-srcset="/fotos-hero/verao/02-cachoeira-3-quedas-960.webp 960w, /fotos-hero/verao/02-cachoeira-3-quedas.webp 1600w" sizes="100vw" loading="eager" alt="Cachoeira 3 Quedas, vizinha da Pousada das Nascentes" decoding="async">
+      <div class="hero-copy">
+        <p class="eyebrow">Cachoeira 3 Quedas · a 800 m da pousada</p>
+        <h2 class="hs-title">Cachoeira <em class="glow">de manhã</em>,<br>ofurô <em class="rose">à noite</em></h2>
+        <p>Três quedas — a das Nascentes, a Andorinha e a da Figueira — a 800 metros da sua suíte. O dia começa na água fria e termina na água quente.</p>
+        <div class="hero-actions">
+          <a class="cta-glow" href="https://api.whatsapp.com/send?phone=5514991797722&text=Olá! Gostaria de consultar valores e disponibilidade para o verão." target="_blank" rel="noopener" tabindex="-1">Reservar o verão</a>
+          <a class="link-glow" href="/localizacao" tabindex="-1">Ver a localização <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </article>
+    <article class="hs-slide" aria-roledescription="slide" aria-label="3 de 4" aria-hidden="true">
+      <img class="hs-photo" data-src="/fotos-hero/verao/03-cachoeira-cassorova.webp" data-srcset="/fotos-hero/verao/03-cachoeira-cassorova-960.webp 960w, /fotos-hero/verao/03-cachoeira-cassorova.webp 1600w" sizes="100vw" loading="eager" alt="Casal no deck diante da cachoeira do Ecoparque Cassorova" decoding="async">
+      <div class="hero-copy">
+        <p class="eyebrow">Cassorova · Recanto das Cachoeiras</p>
+        <h2 class="hs-title">Quedas de <em class="glow">até 60 metros</em><br>no bairro da pousada</h2>
+        <p>Trilhas, tirolesa, arvorismo e mirantes para o vale. Os ecoparques mais procurados de Brotas ficam no Patrimônio, o mesmo bairro da Nascentes.</p>
+        <div class="hero-actions">
+          <a class="cta-glow" href="https://api.whatsapp.com/send?phone=5514991797722&text=Olá! Gostaria de consultar valores e disponibilidade para o verão." target="_blank" rel="noopener" tabindex="-1">Reservar o verão</a>
+          <a class="link-glow" href="/blog/cachoeiras-em-brotas" tabindex="-1">Guia das cachoeiras <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </article>
+    <article class="hs-slide" aria-roledescription="slide" aria-label="4 de 4" aria-hidden="true">
+      <img class="hs-photo" data-src="/fotos-hero/verao/04-parque-dos-saltos.webp" data-srcset="/fotos-hero/verao/04-parque-dos-saltos-960.webp 960w, /fotos-hero/verao/04-parque-dos-saltos.webp 1600w" sizes="100vw" loading="eager" alt="Parque dos Saltos e o Rio Jacaré Pepira ao entardecer" decoding="async">
+      <div class="hero-copy">
+        <p class="eyebrow">Parque dos Saltos · entrada gratuita</p>
+        <h2 class="hs-title">O rio <em class="glow">ao entardecer</em>,<br>a noite <em class="rose">na serra</em></h2>
+        <p>No centro de Brotas, o rio desce em quedas seguidas no meio da mata. Depois, de volta ao silêncio do Patrimônio, onde a noite desacelera.</p>
+        <div class="hero-actions">
+          <a class="cta-glow" href="https://api.whatsapp.com/send?phone=5514991797722&text=Olá! Gostaria de consultar valores e disponibilidade para o verão." target="_blank" rel="noopener" tabindex="-1">Reservar o verão</a>
+          <a class="link-glow" href="/pacotes" tabindex="-1">Ver pacotes <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </article>
+  </div>
+  <div class="glow-orb"></div>
+  <div class="hs-fixed">
+    <NatalFaixa />
+  </div>
+  <div class="hs-controls">
+    <div class="hs-dots" role="group" aria-label="Escolher slide">
+      <button type="button" class="hs-dot is-active" aria-label="Slide 1: A pousada" aria-current="true"><span class="hs-dot-label">A pousada</span><span class="hs-bar"><i></i></span></button>
+      <button type="button" class="hs-dot" aria-label="Slide 2: Cachoeira 3 Quedas"><span class="hs-dot-label">3 Quedas</span><span class="hs-bar"><i></i></span></button>
+      <button type="button" class="hs-dot" aria-label="Slide 3: Cassorova"><span class="hs-dot-label">Cassorova</span><span class="hs-bar"><i></i></span></button>
+      <button type="button" class="hs-dot" aria-label="Slide 4: Parque dos Saltos"><span class="hs-dot-label">Parque dos Saltos</span><span class="hs-bar"><i></i></span></button>
+    </div>
+    <div class="hs-arrows">
+      <button type="button" class="hs-prev" aria-label="Slide anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="hs-pause" aria-label="Pausar slides" aria-pressed="false"><svg class="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg><svg class="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></button>
+      <button type="button" class="hs-next" aria-label="Próximo slide"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<script is:inline>
+(function(){
+  var root = document.querySelector('.hero-slider');
+  if(!root) return;
+  var slides = root.querySelectorAll('.hs-slide');
+  var dots = root.querySelectorAll('.hs-dot');
+  var pauseBtn = root.querySelector('.hs-pause');
+  var DUR = 7000;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cur = 0, timer = null, start = 0, left = DUR, paused = reduce, hover = false;
+  root.style.setProperty('--hs-dur', DUR + 'ms');
+  if(reduce){ root.classList.add('is-paused'); pauseBtn.setAttribute('aria-pressed','true'); pauseBtn.setAttribute('aria-label','Tocar slides'); }
+
+  function load(i){
+    var img = slides[i] && slides[i].querySelector('img[data-src]');
+    if(!img) return;
+    img.srcset = img.dataset.srcset; img.src = img.dataset.src;
+    img.removeAttribute('data-src'); img.removeAttribute('data-srcset');
+  }
+  function go(i){
+    i = (i + slides.length) % slides.length;
+    if(i === cur) return;
+    load(i); load((i + 1) % slides.length);
+    slides[cur].classList.remove('is-active'); slides[cur].setAttribute('aria-hidden','true');
+    slides[i].classList.add('is-active'); slides[i].removeAttribute('aria-hidden');
+    slides.forEach(function(s, k){ s.querySelectorAll('a').forEach(function(a){ if(k === i) a.removeAttribute('tabindex'); else a.setAttribute('tabindex','-1'); }); });
+    dots.forEach(function(d, k){ d.classList.toggle('is-active', k === i); if(k === i) d.setAttribute('aria-current','true'); else d.removeAttribute('aria-current'); });
+    cur = i; left = DUR; restartBar(); schedule();
+  }
+  function restartBar(){
+    var bar = dots[cur].querySelector('.hs-bar i');
+    bar.style.animation = 'none'; void bar.offsetWidth; bar.style.animation = '';
+  }
+  function schedule(){
+    clearTimeout(timer);
+    if(paused || hover || document.hidden) return;
+    start = Date.now();
+    timer = setTimeout(function(){ go(cur + 1); }, left);
+  }
+  function hold(){ if(timer){ clearTimeout(timer); timer = null; left = Math.max(0, left - (Date.now() - start)); } root.classList.add('is-holding'); }
+  function release(){ if(!hover && !paused){ root.classList.remove('is-holding'); schedule(); } }
+
+  dots.forEach(function(d, k){ d.addEventListener('click', function(){ go(k); }); });
+  root.querySelector('.hs-prev').addEventListener('click', function(){ go(cur - 1); });
+  root.querySelector('.hs-next').addEventListener('click', function(){ go(cur + 1); });
+  pauseBtn.addEventListener('click', function(){
+    paused = !paused;
+    root.classList.toggle('is-paused', paused);
+    pauseBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+    pauseBtn.setAttribute('aria-label', paused ? 'Tocar slides' : 'Pausar slides');
+    if(paused) hold(); else { root.classList.remove('is-holding'); schedule(); }
+  });
+  var copyAreas = root.querySelectorAll('.hero-copy, .hs-controls');
+  copyAreas.forEach(function(el){
+    el.addEventListener('mouseenter', function(){ hover = true; hold(); });
+    el.addEventListener('mouseleave', function(){ hover = false; release(); });
+  });
+  root.addEventListener('focusin', function(){ hover = true; hold(); });
+  root.addEventListener('focusout', function(e){ if(!root.contains(e.relatedTarget)){ hover = false; release(); } });
+  root.addEventListener('keydown', function(e){
+    if(e.key === 'ArrowRight'){ go(cur + 1); } else if(e.key === 'ArrowLeft'){ go(cur - 1); }
+  });
+  document.addEventListener('visibilitychange', function(){ if(document.hidden) hold(); else release(); });
+
+  // arrastar no celular
+  var x0 = null, y0 = null;
+  root.addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive:true });
+  root.addEventListener('touchend', function(e){
+    if(x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+    if(Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) go(cur + (dx < 0 ? 1 : -1));
+    x0 = null;
+  }, { passive:true });
+
+  // carrega o 2º slide depois que a página termina de abrir
+  if(document.readyState === 'complete') load(1); else window.addEventListener('load', function(){ load(1); });
+  schedule();
+})();
+</script>

@@ -53,7 +53,8 @@ for (const f of walk(dist)) {
     return t.replace(/<img\b/, '<img loading="lazy" decoding="async"');
   });
   // 2) preload da foto de topo
-  if (!/rel="preload"[^>]*as="image"/.test(h)) {
+  // (páginas cuja foto de topo já é um <img fetchpriority="high">, como o slider da home, não precisam)
+  if (!/rel="preload"[^>]*as="image"/.test(h) && !/<img\b[^>]*fetchpriority="high"/.test(h)) {
     const m = h.match(/class="(?:hero-photo|subhero-photo|photo)"[^>]*background-image:\s*url\(['"]?([^'")]+)['"]?\)/);
     if (m && m[1].startsWith('/')) {
       h = h.replace('</head>', `<link rel="preload" as="image" href="${m[1]}" fetchpriority="high"></head>`);
