@@ -24,7 +24,7 @@ const nome = (n: any) => (n.slug === 'escapada-a-dois' ? 'Pacote com massagem' :
     <p class="fj-sub">Piscina para refrescar, hidromassagem ou ofurô na suíte e as cachoeiras de Brotas a poucos minutos. Escolha o pacote e venha molhar os pés no descanso.</p>
     <div class="fj-cards">
       {pacotes.map((n) => (
-        <a class="fj-card" href={`/pacotes/${n.slug}`}>
+        <a class={`fj-card${n.slug === 'fique-3-pague-2' ? ' fj-card--top' : ''}`} href={`/pacotes/${n.slug}`}>
           <span class="fj-nome">{nome(n)}</span>
           <span class="fj-desc">{curto[n.slug] ?? n.entry.cardEtiqueta}</span>
           <span class="fj-preco">{/^[\d.,]+$/.test(n.entry.precoValor.trim()) ? <><small>a partir de</small> <b>{preco(n.entry.precoValor)}</b></> : <b>{n.entry.precoValor}</b>}</span>
@@ -56,6 +56,8 @@ const nome = (n: any) => (n.slug === 'escapada-a-dois' ? 'Pacote com massagem' :
 .fj-card{ display:flex; flex-direction:column; gap:8px; padding:22px 20px 18px; border-radius:18px; text-decoration:none; color:inherit;
   background:rgba(243,237,226,.08); border:1px solid rgba(143,227,236,.35); backdrop-filter:blur(6px); transition:transform .3s, border-color .3s, background .3s; }
 .fj-card:hover{ transform:translateY(-4px); border-color:#E8A84C; background:rgba(243,237,226,.14); }
+.fj-card--top{ border-color:#E8A84C; background:rgba(232,168,76,.16); box-shadow:0 0 0 1px rgba(232,168,76,.4), 0 18px 40px -18px rgba(232,168,76,.6); }
+.fj-card--top::before{ content:'Mais pedido'; align-self:flex-start; font-size:.64rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; padding:4px 10px; border-radius:999px; background:#E8A84C; color:#0B0607; }
 .fj-nome{ font-family:'Playfair Display Variable','Playfair Display',serif; font-size:1.3rem; line-height:1.2; font-weight:600; }
 .fj-desc{ font-size:.88rem; line-height:1.45; opacity:.85; flex:1; }
 .fj-preco small{ font-size:.74rem; opacity:.8; } .fj-preco b{ display:block; font-size:1.35rem; color:#F2C879; margin-top:2px; }

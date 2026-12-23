@@ -1,6 +1,7 @@
 titulo: Fique 3, pague 2
 publicado: true
-destaque: false
+destaque: true
+destaqueTopo: true
 mostrarNaHome: true
 ordem: 3
 redirecionar:

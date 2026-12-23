@@ -11,7 +11,7 @@ import { listPacotes, img, wa } from '../lib/content';
 // Natal sai da lista em NATAL_LISTA_FIM (fica só o pop-up de últimas vagas)
 const natalFora = Date.now() >= new Date(NATAL_LISTA_FIM).getTime();
 const todos = (await listPacotes()).filter((n) => !(natalFora && n.entry.temaNatal));
-const janeiro = ['refugio-primavera', 'escapada-a-dois', 'fique-3-pague-2', 'aniversariante-do-mes']
+const janeiro = ['fique-3-pague-2', 'refugio-primavera', 'escapada-a-dois', 'aniversariante-do-mes']
   .map((slug) => todos.find((n) => n.slug === slug && !n.entry.esgotado)).filter(Boolean);
 const novos = [...todos.filter((n) => n.entry.destaqueTopo), ...todos.filter((n) => !n.entry.destaqueTopo)];
 // Natal e Réveillon (datas de fim de ano) ficam lado a lado, logo depois do destaque do topo
