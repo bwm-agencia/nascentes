@@ -20,28 +20,28 @@ tituloAntes: Três noites em Brotas,
 tituloDestaque: pagando duas
 chamada: Suíte temática, banheira de hidromassagem ou ofurô e café da manhã completo. A terceira diária é por nossa conta.
 dias: []
-precoValor: '1.070'
+precoValor: '1.100'
 precoTermos: a partir de, 3 noites para o casal
 mensagemWhatsapp: 'Olá! Vi a oferta *Fique 3, pague 2* no site e quero reservar. Meu nome é '
 opcoes:
 - nome: Suíte com hidromassagem
   subtitulo: 14 suítes temáticas, banheira para o casal
-  valor: '1.300'
+  valor: '1.420'
   por: 3 noites para o casal
   itens:
   - 2 diárias com café da manhã completo
   - 3ª diária grátis (sem café)
   - Banheira de hidromassagem para o casal
-  mensagemWhatsapp: 'Olá! Quero a oferta Fique 3, pague 2 na suíte com hidromassagem (R$ 1.300). Meu nome é '
+  mensagemWhatsapp: 'Olá! Quero a oferta Fique 3, pague 2 na suíte com hidromassagem (R$ 1.420). Meu nome é '
 - nome: Suíte com ofurô
   subtitulo: 4 suítes temáticas, ofurô cromoterápico
-  valor: '1.070'
+  valor: '1.100'
   por: 3 noites para o casal
   itens:
   - 2 diárias com café da manhã completo
   - 3ª diária grátis (sem café)
   - Ofurô cromoterápico individual
-  mensagemWhatsapp: 'Olá! Quero a oferta Fique 3, pague 2 na suíte com ofurô (R$ 1.070). Meu nome é '
+  mensagemWhatsapp: 'Olá! Quero a oferta Fique 3, pague 2 na suíte com ofurô (R$ 1.100). Meu nome é '
 opcoesEtiqueta: Escolham a suíte
 opcoesTitulo: Duas formas de aproveitar a oferta
 opcoesTexto: Os valores são para o casal, pelas três noites. As duas primeiras incluem café da manhã completo.
@@ -71,9 +71,9 @@ resumo:
 - rotulo: Estadia
   valor: 3 noites, paga 2
 - rotulo: Com hidromassagem
-  valor: R$ 1.300
+  valor: R$ 1.420
 - rotulo: Com ofurô
-  valor: R$ 1.070
+  valor: R$ 1.100
 validade: Válido o ano todo, exceto feriados. Não válido de 20 de dezembro a 05 de janeiro
 legendaCafe: Incluso nas duas primeiras manhãs
 brotas:
@@ -94,7 +94,7 @@ faq:
 - pergunta: Como funciona o Fique 3, pague 2?
   resposta: Vocês ficam três noites e pagam duas. O café da manhã completo está incluído nas duas primeiras manhãs. Na terceira, se quiserem, é só pedir o café separado.
 - pergunta: Os valores são por pessoa?
-  resposta: Não. R$ 1.300 (suíte com hidromassagem) ou R$ 1.070 (suíte com ofurô) é o valor total para o casal, pelas três noites.
+  resposta: Não. R$ 1.420 (suíte com hidromassagem) ou R$ 1.100 (suíte com ofurô) é o valor total para o casal, pelas três noites.
 - pergunta: Qual a diferença entre hidromassagem e ofurô?
   resposta: São 14 suítes com banheira de hidromassagem para o casal e 4 suítes com ofurô cromoterápico individual. As duas opções estão incluídas no pacote, é só escolher o clima que combina mais com vocês.
 - pergunta: Para quais datas a oferta é válida?
