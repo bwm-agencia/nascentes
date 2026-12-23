@@ -2,6 +2,8 @@
 import NatalDeco from '../components/NatalDeco.astro';
 import NatalFaixa from '../components/NatalFaixa.astro';
 import NatalPopup from '../components/NatalPopup.astro';
+import FeriasJaneiro from '../components/FeriasJaneiro.astro';
+import { FERIAS_JANEIRO_FIM } from '../lib/natal';
 import HeroSlider from '../components/HeroSlider.astro';
 import HeroFoto from '../components/HeroFoto.astro';
 import { heroHome } from '../config/site';
@@ -13,6 +15,10 @@ import '../styles/index.css';
 import { listPacotes, img, wa } from '../lib/content';
 const todos = await listPacotes();
 const marcados = todos.filter((x) => x.entry.mostrarNaHome);
+const feriasAtivo = Date.now() <= new Date(FERIAS_JANEIRO_FIM).getTime();
+const janeiroHome = ['fique-3-pague-2', 'refugio-primavera', 'escapada-a-dois', 'aniversariante-do-mes']
+  .map((slug) => todos.find((n) => n.slug === slug && !n.entry.esgotado)).filter(Boolean);
+const usaJaneiro = feriasAtivo && janeiroHome.length > 0;
 const pacotesHome = (marcados.length ? marcados : todos).slice(0, 3);
 ---
 <Layout title={"Pousada das Nascentes — À beira do rio, depois do anoitecer"} script="/js/index.js">
@@ -191,6 +197,13 @@ const pacotesHome = (marcados.length ? marcados : todos).slice(0, 3);
 
 {pacotesHome.some((x) => x.entry.temaReveillon) && <script is:inline src="/js/fogos.js" defer></script>}
 <section class="packages-night" id="pacotes">
+  {usaJaneiro && (
+    <div id="home-janeiro" data-fim={FERIAS_JANEIRO_FIM}>
+      <FeriasJaneiro pacotes={janeiroHome} />
+      <p style="text-align:center;margin-top:-20px;"><a class="link-glow" href="/pacotes">Ver todos os pacotes <span class="arrow">→</span></a></p>
+    </div>
+  )}
+  <div id="home-pacotes-padrao" hidden={usaJaneiro}>
   <div class="pkg-head reveal">
     <p class="eyebrow">Pacotes</p>
     <h2>Combinações para desacelerar</h2>
@@ -214,6 +227,8 @@ const pacotesHome = (marcados.length ? marcados : todos).slice(0, 3);
       </div>
     ))}
   </div>
+  </div>
+  <script is:inline>(function(){var j=document.getElementById('home-janeiro');if(j&&Date.now()>new Date(j.dataset.fim).getTime()){j.remove();document.getElementById('home-pacotes-padrao').hidden=false;}})();</script>
 </section>
 
 <section class="honeymoon-cta" id="lua-de-mel">
