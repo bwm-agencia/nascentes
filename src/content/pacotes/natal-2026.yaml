@@ -1,7 +1,7 @@
 titulo: Natal 2026
 publicado: true
-destaque: true
-destaqueTopo: true
+destaque: false
+destaqueTopo: false
 mostrarNaHome: true
 temaNatal: true
 ordem: 1

@@ -1,0 +1,67 @@
+---
+import { img } from '../lib/content';
+// Destaque "Férias de Janeiro": pacotes válidos a partir de 06/01. Preços vêm dos próprios pacotes (reajuste automático em 05/01).
+const { pacotes } = Astro.props as { pacotes: any[] };
+const preco = (v: string) => (/^[\d.,]+$/.test(v.trim()) ? `R$ ${v}` : v);
+const curto: Record<string, string> = {
+  'refugio-primavera': '2 diárias para o casal, café da manhã incluso',
+  'escapada-a-dois': '2 diárias com massagem para os dois',
+  'fique-3-pague-2': '3 noites pagando 2',
+  'aniversariante-do-mes': 'para o aniversariante, em 2 diárias',
+};
+const nome = (n: any) => (n.slug === 'escapada-a-dois' ? 'Pacote com massagem' : n.entry.titulo);
+---
+<section class="fj" id="ferias-de-janeiro" aria-label="Férias de Janeiro">
+  <div class="fj-bg" style={`background-image:url('${img('/fotos-experiencia/piscina-jardim/foto-01.webp')}')`}></div>
+  <div class="fj-agua" aria-hidden="true">
+    <svg class="fj-onda fj-onda--1" viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 60 C180 20 360 100 540 60 S900 20 1080 60 1260 100 1440 60 V120 H0Z"/></svg>
+    <svg class="fj-onda fj-onda--2" viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 70 C200 110 380 30 580 70 S960 110 1140 70 1300 40 1440 70 V120 H0Z"/></svg>
+    {Array.from({ length: 12 }).map((_, i) => <span class="fj-bolha" style={`left:${(i * 8.3 + 3) % 100}%; --d:${6 + (i % 5) * 1.7}s; --s:${6 + (i % 4) * 5}px; animation-delay:${(i % 6) * -1.3}s`}></span>)}
+  </div>
+  <div class="fj-inner">
+    <p class="fj-eyebrow">Férias de Janeiro</p>
+    <h2>Janeiro pede <em>água</em>.<br>Mergulhe de cabeça em Brotas.</h2>
+    <p class="fj-sub">Piscina para refrescar, hidromassagem ou ofurô na suíte e as cachoeiras de Brotas a poucos minutos. Escolha o pacote e venha molhar os pés no descanso.</p>
+    <div class="fj-cards">
+      {pacotes.map((n) => (
+        <a class="fj-card" href={`/pacotes/${n.slug}`}>
+          <span class="fj-nome">{nome(n)}</span>
+          <span class="fj-desc">{curto[n.slug] ?? n.entry.cardEtiqueta}</span>
+          <span class="fj-preco">{/^[\d.,]+$/.test(n.entry.precoValor.trim()) ? <><small>a partir de</small> <b>{preco(n.entry.precoValor)}</b></> : <b>{n.entry.precoValor}</b>}</span>
+          <span class="fj-go">Ver pacote →</span>
+        </a>
+      ))}
+    </div>
+    <p class="fj-nota">Pacotes válidos a partir de 06/01, sujeitos à disponibilidade. Consulte as datas pelo WhatsApp.</p>
+  </div>
+</section>
+<style is:global>
+.fj{ position:relative; overflow:hidden; margin:0 auto 56px; max-width:var(--max,1240px); border-radius:26px; color:#F3EDE2; isolation:isolate;
+  background:linear-gradient(160deg,#0d4a55 0%,#0a3a44 55%,#072a33 100%); box-shadow:0 30px 70px -30px rgba(0,0,0,.65); }
+.fj-bg{ position:absolute; inset:0; background-size:cover; background-position:center 40%; opacity:.28; mix-blend-mode:luminosity; z-index:-3; }
+.fj::before{ content:''; position:absolute; inset:0; background:linear-gradient(180deg,rgba(7,42,51,.55),rgba(7,42,51,.9)); z-index:-2; }
+.fj-agua{ position:absolute; inset:0; z-index:-1; pointer-events:none; }
+.fj-onda{ position:absolute; left:0; width:200%; height:90px; bottom:0; }
+.fj-onda--1{ fill:rgba(122,214,224,.16); animation:fjOnda 14s linear infinite; }
+.fj-onda--2{ fill:rgba(122,214,224,.1); bottom:-8px; height:110px; animation:fjOnda 22s linear infinite reverse; }
+@keyframes fjOnda{ to{ transform:translateX(-50%); } }
+.fj-bolha{ position:absolute; bottom:-20px; width:var(--s); height:var(--s); border-radius:50%; border:1px solid rgba(190,240,246,.55); background:rgba(190,240,246,.08); animation:fjSobe var(--d) ease-in infinite; }
+@keyframes fjSobe{ 0%{ transform:translateY(0) translateX(0); opacity:0; } 15%{ opacity:.9; } 100%{ transform:translateY(-420px) translateX(14px); opacity:0; } }
+.fj-inner{ padding:56px 44px 64px; text-align:center; }
+.fj-eyebrow{ display:inline-block; font-size:.74rem; font-weight:800; letter-spacing:.24em; text-transform:uppercase; color:#8fe3ec; padding:7px 16px; border:1px solid rgba(143,227,236,.5); border-radius:999px; margin-bottom:18px; }
+.fj h2{ font-family:'Playfair Display Variable','Playfair Display',serif; font-weight:600; font-size:clamp(2rem,4.2vw,3.2rem); line-height:1.12; margin:0 0 16px; }
+.fj h2 em{ font-style:italic; color:#8fe3ec; }
+.fj-sub{ max-width:640px; margin:0 auto 34px; font-size:1.02rem; line-height:1.6; opacity:.92; }
+.fj-cards{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; text-align:left; }
+.fj-card{ display:flex; flex-direction:column; gap:8px; padding:22px 20px 18px; border-radius:18px; text-decoration:none; color:inherit;
+  background:rgba(243,237,226,.08); border:1px solid rgba(143,227,236,.35); backdrop-filter:blur(6px); transition:transform .3s, border-color .3s, background .3s; }
+.fj-card:hover{ transform:translateY(-4px); border-color:#E8A84C; background:rgba(243,237,226,.14); }
+.fj-nome{ font-family:'Playfair Display Variable','Playfair Display',serif; font-size:1.3rem; line-height:1.2; font-weight:600; }
+.fj-desc{ font-size:.88rem; line-height:1.45; opacity:.85; flex:1; }
+.fj-preco small{ font-size:.74rem; opacity:.8; } .fj-preco b{ display:block; font-size:1.35rem; color:#F2C879; margin-top:2px; }
+.fj-go{ margin-top:4px; font-size:.82rem; font-weight:700; color:#8fe3ec; }
+.fj-nota{ margin:26px 0 0; font-size:.8rem; opacity:.7; }
+@media (max-width:1000px){ .fj-cards{ grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:560px){ .fj{ border-radius:20px; margin-bottom:40px; } .fj-inner{ padding:40px 18px 48px; } .fj-cards{ grid-template-columns:1fr; } }
+@media (prefers-reduced-motion:reduce){ .fj-onda,.fj-bolha{ animation:none; } }
+</style>

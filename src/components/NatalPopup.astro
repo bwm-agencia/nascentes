@@ -1,0 +1,59 @@
+---
+import { listPacotes, wa } from '../lib/content';
+import { NATAL_POPUP_FIM } from '../lib/natal';
+// Pop-up "Últimas vagas" do Natal. Aparece uma vez por visita e sai do ar sozinho depois de NATAL_POPUP_FIM.
+const natal = (await listPacotes()).find((x) => x.entry.temaNatal && !x.entry.esgotado);
+const ativo = !!natal && Date.now() <= new Date(NATAL_POPUP_FIM).getTime();
+const preco = natal && /^[\d.,]+$/.test(natal.entry.precoValor.trim()) ? `R$ ${natal.entry.precoValor}` : natal?.entry.precoValor;
+const zap = wa('Olá! Vi o aviso de últimas vagas do Natal e gostaria de saber se ainda há suíte disponível (23 a 27/12).');
+---
+{ativo && natal && (
+  <div class="np-overlay" id="natal-popup" data-fim={NATAL_POPUP_FIM} role="dialog" aria-modal="true" aria-labelledby="np-titulo" hidden>
+    <div class="np-card">
+      <button class="np-close" type="button" aria-label="Fechar">&times;</button>
+      <p class="np-tag"><i></i>Últimas vagas</p>
+      <h2 id="np-titulo">Natal em Brotas <em>ainda tem suíte</em></h2>
+      <p class="np-txt">De 23 a 27/12, com happy hour de chopp na noite de 24/12. Últimas suítes, só até 24/12.</p>
+      {preco && <p class="np-preco">a partir de <b>{preco}</b></p>}
+      <div class="np-actions">
+        <a class="np-btn" href={zap} target="_blank" rel="noopener">Garantir minha vaga</a>
+        <a class="np-link" href={`/pacotes/${natal.slug}`}>Ver o pacote</a>
+      </div>
+    </div>
+  </div>
+)}
+<style is:global>
+.np-overlay{ position:fixed; inset:0; z-index:9000; display:flex; align-items:center; justify-content:center; padding:20px; background:rgba(11,6,7,.72); backdrop-filter:blur(4px); opacity:0; transition:opacity .35s; }
+.np-overlay[hidden]{ display:none; }
+.np-overlay.show{ opacity:1; }
+.np-card{ position:relative; width:min(460px,100%); padding:38px 34px 30px; border-radius:22px; text-align:center; color:#F3EDE2;
+  background:radial-gradient(120% 90% at 50% 0%, #4a1522 0%, #23090B 70%); border:1px solid rgba(242,200,121,.55);
+  box-shadow:0 30px 80px -20px rgba(0,0,0,.7), 0 0 0 1px rgba(232,168,76,.15); transform:translateY(18px) scale(.97); transition:transform .4s cubic-bezier(.2,.8,.2,1); }
+.np-overlay.show .np-card{ transform:none; }
+.np-close{ position:absolute; top:10px; right:14px; background:none; border:0; color:#F3EDE2; font-size:1.8rem; line-height:1; cursor:pointer; opacity:.7; }
+.np-close:hover{ opacity:1; }
+.np-tag{ display:inline-flex; align-items:center; gap:8px; font-size:.72rem; font-weight:800; letter-spacing:.2em; text-transform:uppercase; color:#F2C879; margin-bottom:12px; }
+.np-tag i{ width:8px; height:8px; border-radius:50%; background:#E8A84C; box-shadow:0 0 0 0 rgba(232,168,76,.7); animation:npPulse 1.6s infinite; }
+@keyframes npPulse{ 70%{ box-shadow:0 0 0 10px rgba(232,168,76,0); } 100%{ box-shadow:0 0 0 0 rgba(232,168,76,0); } }
+.np-card h2{ font-family:'Playfair Display Variable','Playfair Display',serif; font-size:2rem; line-height:1.15; margin:0 0 12px; font-weight:600; }
+.np-card h2 em{ display:block; font-style:italic; color:#F2C879; }
+.np-txt{ font-size:.97rem; line-height:1.55; opacity:.9; margin:0 0 12px; }
+.np-preco{ font-size:.9rem; margin:0 0 20px; opacity:.9; } .np-preco b{ color:#F2C879; font-size:1.2rem; }
+.np-actions{ display:flex; flex-direction:column; align-items:center; gap:12px; }
+.np-btn{ display:inline-block; width:100%; padding:14px 22px; border-radius:999px; background:linear-gradient(135deg,#E8A84C,#C97A2B); color:#0B0607; font-weight:800; font-size:.95rem; text-decoration:none; }
+.np-link{ color:#F2C879; font-size:.88rem; text-decoration:underline; text-underline-offset:3px; }
+@media (max-width:520px){ .np-card{ padding:34px 22px 24px; } .np-card h2{ font-size:1.65rem; } }
+</style>
+<script is:inline>
+(function(){
+  var e=document.getElementById('natal-popup'); if(!e) return;
+  if(Date.now()>new Date(e.dataset.fim).getTime()){ e.remove(); return; }
+  try{ if(sessionStorage.getItem('np-visto')) return; }catch(x){}
+  function fechar(){ e.classList.remove('show'); setTimeout(function(){ e.hidden=true; },350); try{ sessionStorage.setItem('np-visto','1'); }catch(x){} }
+  setTimeout(function(){ e.hidden=false; requestAnimationFrame(function(){ e.classList.add('show'); }); },1500);
+  e.querySelector('.np-close').addEventListener('click',fechar);
+  e.addEventListener('click',function(ev){ if(ev.target===e) fechar(); });
+  e.querySelector('.np-btn').addEventListener('click',fechar);
+  document.addEventListener('keydown',function(ev){ if(ev.key==='Escape') fechar(); });
+})();
+</script>

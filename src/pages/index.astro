@@ -1,6 +1,7 @@
 ---
 import NatalDeco from '../components/NatalDeco.astro';
 import NatalFaixa from '../components/NatalFaixa.astro';
+import NatalPopup from '../components/NatalPopup.astro';
 import HeroSlider from '../components/HeroSlider.astro';
 import HeroFoto from '../components/HeroFoto.astro';
 import { heroHome } from '../config/site';
@@ -338,4 +339,5 @@ const pacotesHome = (marcados.length ? marcados : todos).slice(0, 3);
   </div>
 </section>
 <FooterHome />
+<NatalPopup />
 </Layout>

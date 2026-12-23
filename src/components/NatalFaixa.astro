@@ -1,9 +1,10 @@
 ---
 import { listPacotes } from '../lib/content';
+import { NATAL_POPUP_FIM } from '../lib/natal';
 // rotulo (opcional): texto pequeno acima da faixa, ex.: "Próximo feriado"
 const { rotulo } = Astro.props as { rotulo?: string };
-// Faixa de destaque do Natal no topo da página inicial. Some sozinha depois de 27/12.
-const FIM = '2026-12-27T23:59:59-03:00';
+// Faixa de destaque do Natal no topo da página inicial. Some sozinha junto com o pop-up de últimas vagas (24/12).
+const FIM = NATAL_POPUP_FIM;
 const natal = (await listPacotes()).find((x) => x.entry.temaNatal && !x.entry.esgotado);
 const ativo = !!natal && Date.now() <= new Date(FIM).getTime();
 const preco = natal && /^[\d.,]+$/.test(natal.entry.precoValor.trim()) ? `R$ ${natal.entry.precoValor}` : natal?.entry.precoValor;

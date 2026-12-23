@@ -4,8 +4,15 @@ import Menu from '../components/Menu.astro';
 import Footer from '../components/Footer.astro';
 import '../styles/pacotes.css';
 import PacoteCard from '../components/PacoteCard.astro';
+import FeriasJaneiro from '../components/FeriasJaneiro.astro';
+import NatalPopup from '../components/NatalPopup.astro';
+import { NATAL_LISTA_FIM } from '../lib/natal';
 import { listPacotes, img, wa } from '../lib/content';
-const todos = await listPacotes();
+// Natal sai da lista em NATAL_LISTA_FIM (fica só o pop-up de últimas vagas)
+const natalFora = Date.now() >= new Date(NATAL_LISTA_FIM).getTime();
+const todos = (await listPacotes()).filter((n) => !(natalFora && n.entry.temaNatal));
+const janeiro = ['refugio-primavera', 'escapada-a-dois', 'fique-3-pague-2', 'aniversariante-do-mes']
+  .map((slug) => todos.find((n) => n.slug === slug && !n.entry.esgotado)).filter(Boolean);
 const novos = [...todos.filter((n) => n.entry.destaqueTopo), ...todos.filter((n) => !n.entry.destaqueTopo)];
 // Natal e Réveillon (datas de fim de ano) ficam lado a lado, logo depois do destaque do topo
 // Pacotes esgotados saem da grade principal e ficam numa faixa compacta no fim da lista
@@ -32,6 +39,7 @@ const tick = '<svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>';
     <h2>Uma combinação perfeita para o seu momento</h2>
     <p>Preparamos excelentes alternativas para curtir Brotas — do jeito de sempre ou em datas especiais. Fale com a gente e complete seu pacote com opcionais.</p>
   </div>
+  {janeiro.length > 0 && <FeriasJaneiro pacotes={janeiro} />}
   <div class="package-grid">
     {topo.map((n) => <PacoteCard n={n} />)}
     {festivos.length > 0 && (
@@ -69,6 +77,7 @@ const tick = '<svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>';
   </div>
 </section>
 <Footer />
+<NatalPopup />
 <div class="suite-modal-overlay" id="suite-modal-overlay">
   <div class="suite-modal">
     <button class="suite-modal-close" type="button" aria-label="Fechar">&times;</button>
