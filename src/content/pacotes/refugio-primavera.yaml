@@ -9,7 +9,7 @@ redirecionar:
 palavraChave: refúgio primavera
 palavrasSecundarias: []
 metaTitulo: 'Refúgio Primavera: pacote para casais em Brotas'
-metaDescricao: 2 diárias em suíte temática com hidro ou ofurô, mini espumante, sais de banho, um mimo e late check-out às 17h. R$ 1.270 o casal.
+metaDescricao: 2 diárias em suíte temática com hidro ou ofurô, mini espumante, sais de banho, um mimo e late check-out às 17h. R$ 1.310 o casal.
 semIndexar: false
 fotoFoco: 55
 fotoHero: /uploads/pacotes/refugio-primavera-hero.webp
@@ -19,9 +19,9 @@ tituloAntes: Dois dias sem agenda,
 tituloDestaque: só para vocês dois
 chamada: Um convite para desacelerar, respirar fundo e se reconectar, com o outro e consigo mesmo. A suíte já vai estar pronta quando vocês chegarem.
 dias: []
-precoValor: '1.270'
+precoValor: '1.310'
 precoTermos: 2 diárias para o casal, café da manhã incluso
-mensagemWhatsapp: 'Olá! Vi o pacote *Refúgio Primavera* (2 diárias para o casal, R$ 1.270) no site e quero reservar. Meu nome é '
+mensagemWhatsapp: 'Olá! Vi o pacote *Refúgio Primavera* (2 diárias para o casal, R$ 1.310) no site e quero reservar. Meu nome é '
 opcoes: []
 incluiTitulo: Do primeiro brinde ao último mergulho
 incluiTexto: Tudo o que está no Refúgio Primavera, na ordem em que vocês vão viver.
@@ -100,7 +100,7 @@ comparar:
   texto: As mesmas 2 diárias e o late check-out às 17h, com uma massagem para cada um já incluída.
   pacote: escapada-a-dois
 faq:
-- pergunta: O valor de R$ 1.270 é por pessoa?
+- pergunta: O valor de R$ 1.310 é por pessoa?
   resposta: Não. É o valor total para o casal, com as duas diárias, o café da manhã nas duas manhãs, o mini espumante, os sais de banho, o mimo e o late check-out inclusos.
 - pergunta: Posso escolher a suíte?
   resposta: Pode. Conta pra gente qual chamou mais atenção no momento da reserva. Sempre que a data permite, a gente separa a de vocês.
@@ -122,7 +122,7 @@ ctaFoto: /uploads/pacotes/refugio-primavera-cta.webp
 ctaEtiqueta: Esperamos por vocês
 ctaTitulo: Está tudo pronto aqui
 ctaDestaque: falta escolher a data
-ctaTexto: Dois dias sem obrigação nenhuma, água quente, silêncio e uma tarde inteira sem pensar em absolutamente nada. R$ 1.270 o casal.
+ctaTexto: Dois dias sem obrigação nenhuma, água quente, silêncio e uma tarde inteira sem pensar em absolutamente nada. R$ 1.310 o casal.
 cardItens:
 - 2 diárias em suíte temática, preparada para a chegada de vocês
 - 1 mini espumante

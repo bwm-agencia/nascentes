@@ -9,7 +9,7 @@ redirecionar:
 palavraChave: escapada a dois
 palavrasSecundarias: []
 metaTitulo: 'Escapada a dois: pacote com massagem em Brotas'
-metaDescricao: Dois dias para desacelerar com massagem para o casal (1 para cada), café da manhã e late check-out às 17h. R$ 1.380 o casal.
+metaDescricao: Dois dias para desacelerar com massagem para o casal (1 para cada), café da manhã e late check-out às 17h. R$ 1.420 o casal.
 semIndexar: false
 fotoFoco: 45
 fotoHero: /uploads/pacotes/escapada-a-dois-hero.webp
@@ -19,9 +19,9 @@ tituloAntes: Dois dias em que o mundo
 tituloDestaque: pode esperar
 chamada: Massagem para os dois, suíte temática com hidro ou ofurô e check-out só às 17h. Um pacote para o corpo entender que dá para relaxar.
 dias: []
-precoValor: '1.380'
+precoValor: '1.420'
 precoTermos: 2 diárias para o casal, com massagem e café da manhã
-mensagemWhatsapp: 'Olá! Vi o pacote *Escapada a dois* (2 diárias com massagem para o casal, R$ 1.380) no site e quero reservar. Meu nome é '
+mensagemWhatsapp: 'Olá! Vi o pacote *Escapada a dois* (2 diárias com massagem para o casal, R$ 1.420) no site e quero reservar. Meu nome é '
 opcoes: []
 incluiTitulo: Massagem, água quente e tempo
 incluiTexto: Tudo o que está na Escapada a dois, na ordem em que vocês vão viver.
@@ -102,7 +102,7 @@ comparar:
   texto: As mesmas 2 diárias e o late check-out às 17h, com mini espumante, sais de banho e um mimo especial.
   pacote: refugio-primavera
 faq:
-- pergunta: O valor de R$ 1.380 é por pessoa?
+- pergunta: O valor de R$ 1.420 é por pessoa?
   resposta: Não. É o valor total para o casal, com as duas diárias, o café da manhã nas duas manhãs, as duas massagens, o mimo e o late check-out inclusos.
 - pergunta: A massagem é para os dois mesmo?
   resposta: Sim. É uma massagem para cada um, na sala de massagem da pousada. O horário é combinado com vocês durante a estadia.
@@ -124,7 +124,7 @@ ctaFoto: /uploads/pacotes/escapada-a-dois-cta.webp
 ctaEtiqueta: Esperamos por vocês
 ctaTitulo: Dois dias sem ninguém cobrar nada
 ctaDestaque: falta só escolher a data
-ctaTexto: O telefone no silencioso, a água quente e uma massagem para cada um. R$ 1.380 o casal.
+ctaTexto: O telefone no silencioso, a água quente e uma massagem para cada um. R$ 1.420 o casal.
 cardItens:
 - 2 diárias para o casal
 - Suíte temática com hidromassagem ou ofurô cromoterápico
